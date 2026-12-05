@@ -1,0 +1,224 @@
+<!DOCTYPE html><html lang="en" dir="ltr" data-theme="dark" data-has-toc data-has-sidebar class="astro-4cy6guw3"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Blob surface | Mol* Documentation</title><link rel="canonical" href="https://molstar.org/docs/v6/representations/blob-surface/"/><link rel="sitemap" href="/docs/sitemap-index.xml"/><link rel="shortcut icon" href="/docs/favicon.ico" type="image/x-icon"/><meta name="generator" content="Astro v7.4.5"/><meta name="generator" content="Starlight v0.42.8"/><meta property="og:title" content="Blob surface"/><meta property="og:type" content="article"/><meta property="og:url" content="https://molstar.org/docs/v6/representations/blob-surface/"/><meta property="og:locale" content="en"/><meta property="og:description" content="The blob-surface structure representation: how atoms become blobs, the grouping methods and blob shapes, the parameters, and what they cost."/><meta property="og:site_name" content="Mol* Documentation"/><meta name="twitter:card" content="summary_large_image"/><meta name="description" content="The blob-surface structure representation: how atoms become blobs, the grouping methods and blob shapes, the parameters, and what they cost."/><script>
+	window.StarlightThemeProvider = (() => {
+		const storedTheme =
+			typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme');
+		const theme =
+			storedTheme ||
+			(window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+		document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark';
+		return {
+			updatePickers(theme = storedTheme || 'auto') {
+				document.querySelectorAll('starlight-theme-select').forEach((picker) => {
+					const select = picker.querySelector('select');
+					if (select) select.value = theme;
+					/** @type {HTMLTemplateElement | null} */
+					const tmpl = document.querySelector(`#theme-icons`);
+					const newIcon = tmpl && tmpl.content.querySelector('.' + theme);
+					if (newIcon) {
+						const oldIcon = picker.querySelector('svg.label-icon');
+						if (oldIcon) {
+							oldIcon.replaceChildren(...newIcon.cloneNode(true).childNodes);
+						}
+					}
+				});
+			},
+		};
+	})();
+</script><template id="theme-icons"><svg aria-hidden="true" class="light astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg aria-hidden="true" class="dark astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg aria-hidden="true" class="auto astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></template><link rel="stylesheet" href="/docs/_astro/print.ehPL0gv-.css" media="print"><link rel="stylesheet" href="/docs/_astro/common.C6DZ5E5O.css"><style>@layer starlight.components{svg:where(.astro-s2b5g7qz){color:var(--sl-icon-color);font-size:var(--sl-icon-size,1em);width:1em;height:1em;overflow:visible}}
+</style><script type="module" src="/docs/_astro/page.cNngjUgL.js"></script></head><body class="astro-4cy6guw3"><a class="sl-skip-link astro-sxetpb74" href="#_top">Skip to content</a><div class="page sl-flex astro-uzeb4pnx"><header class="header astro-uzeb4pnx"><div class="header astro-n7dy4656"><div class="title-wrapper sl-flex astro-n7dy4656"><a href="/docs/" class="site-title sl-flex astro-qp6bvsq2"><span class="astro-qp6bvsq2" translate="no">Mol* Documentation</span></a></div><div class="sl-flex print:hidden astro-n7dy4656"><site-search class="astro-n7dy4656 astro-b3sjqhr6" data-translations="{&quot;placeholder&quot;:&quot;Search&quot;}"><button data-open-modal disabled aria-label="Search" aria-keyshortcuts="Control+K" class="astro-b3sjqhr6"><svg aria-hidden="true" class="astro-b3sjqhr6 astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21.71 20.29 18 16.61A9 9 0 1 0 16.61 18l3.68 3.68a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.39ZM11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z"/></svg><span class="sl-hidden md:sl-block astro-b3sjqhr6" aria-hidden="true">Search</span><kbd class="sl-hidden md:sl-flex astro-b3sjqhr6" style="display: none;"><kbd class="astro-b3sjqhr6">Ctrl</kbd><kbd class="astro-b3sjqhr6">K</kbd></kbd></button><dialog style="padding:0" aria-label="Search" class="astro-b3sjqhr6"><div class="dialog-frame sl-flex astro-b3sjqhr6"><button data-close-modal class="sl-flex md:sl-hidden astro-b3sjqhr6">Cancel</button><div class="search-container astro-b3sjqhr6"><div id="starlight__search" class="astro-b3sjqhr6"></div></div></div></dialog></site-search><script>
+	(() => {
+		const openBtn = document.querySelector('button[data-open-modal]');
+		const shortcut = openBtn?.querySelector('kbd');
+		if (!openBtn || !(shortcut instanceof HTMLElement)) return;
+		const platformKey = shortcut.querySelector('kbd');
+		if (platformKey && /(Mac|iPhone|iPod|iPad)/i.test(navigator.platform)) {
+			platformKey.textContent = '⌘';
+			openBtn.setAttribute('aria-keyshortcuts', 'Meta+K');
+		}
+		shortcut.style.display = '';
+	})();
+</script><script type="module" src="/docs/_astro/Search.astro_astro_type_script_index_0_lang.CFuXItk_.js"></script></div><div class="sl-hidden md:sl-flex print:hidden right-group astro-n7dy4656"><div class="sl-flex social-icons astro-n7dy4656"><a href="https://github.com/molstar/molstar" rel="me" class="sl-flex astro-agaip46g"><span class="sr-only astro-agaip46g">GitHub</span><svg aria-hidden="true" class="astro-agaip46g astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.08 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3Z"/></svg></a></div><label class="version-select astro-jcjov46q"><span class="sr-only astro-jcjov46q">Documentation version</span><select aria-label="Documentation version" class="astro-jcjov46q"><option value="/docs/v6/representations/blob-surface/" selected class="astro-jcjov46q">v6 (preview)</option><option value="/docs/v5/" class="astro-jcjov46q">v5 (latest)</option><option value="/docs/versions/" class="astro-jcjov46q">All versions…</option></select></label><script type="module">for(let e of document.querySelectorAll(`.version-select select`))e.addEventListener(`change`,()=>{window.location.assign(e.value)});</script><starlight-theme-select><label style="--sl-select-width: 6.25em" class="astro-wn4ukewf"><span class="sr-only astro-wn4ukewf">Select theme</span><svg aria-hidden="true" class="icon label-icon astro-wn4ukewf astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg><select autocomplete="off" class="astro-wn4ukewf"><option value="dark" class="astro-wn4ukewf">Dark</option><option value="light" class="astro-wn4ukewf">Light</option><option value="auto" selected class="astro-wn4ukewf">Auto</option></select><svg aria-hidden="true" class="icon caret astro-wn4ukewf astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>
+	StarlightThemeProvider.updatePickers();
+</script><script type="module">var e=`starlight-theme`,t=e=>e===`auto`||e===`dark`||e===`light`?e:`auto`,n=()=>t(typeof localStorage<`u`&&localStorage.getItem(e));function r(t){typeof localStorage<`u`&&localStorage.setItem(e,t===`light`||t===`dark`?t:``)}var i=()=>matchMedia(`(prefers-color-scheme: light)`).matches?`light`:`dark`;function a(e){StarlightThemeProvider.updatePickers(e),document.documentElement.dataset.theme=e===`auto`?i():e,r(e)}matchMedia(`(prefers-color-scheme: light)`).addEventListener(`change`,()=>{n()===`auto`&&a(`auto`)});var o=class extends HTMLElement{constructor(){super(),a(n()),this.querySelector(`select`)?.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&a(t(e.currentTarget.value))})}};customElements.define(`starlight-theme-select`,o);</script><script type="module">var e=class extends HTMLElement{constructor(){super();let e=this.querySelector(`select`);e&&(e.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&(window.location.pathname=e.currentTarget.value)}),window.addEventListener(`pageshow`,t=>{if(!t.persisted)return;let n=e.querySelector(`option[selected]`)?.index;n!==e.selectedIndex&&(e.selectedIndex=n??0)}))}};customElements.define(`starlight-lang-select`,e);</script></div></div></header><nav class="sidebar print:hidden astro-uzeb4pnx" aria-label="Main"><button popovertarget="starlight__sidebar" class="sl-menu-button sl-flex md:sl-hidden print:hidden astro-nliybd63"><svg aria-hidden="true" class="open-menu astro-nliybd63 astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M3 8h18a1 1 0 1 0 0-2H3a1 1 0 0 0 0 2Zm18 8H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Zm0-5H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Z"/></svg><svg aria-hidden="true" class="close-menu astro-nliybd63 astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="m13.41 12 6.3-6.29a1.004 1.004 0 1 0-1.42-1.42L12 10.59l-6.29-6.3a1.004 1.004 0 0 0-1.42 1.42l6.3 6.29-6.3 6.29a1 1 0 0 0 0 1.42.998.998 0 0 0 1.42 0l6.29-6.3 6.29 6.3a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.42L13.41 12Z"/></svg><span class="sr-only astro-nliybd63">Menu</span></button><script type="module">var e=class extends HTMLElement{constructor(){super();let e=matchMedia(`(min-width: 50em)`),t=()=>{this.popover=e.matches?null:`auto`};t(),e.addEventListener(`change`,()=>t()),this.addEventListener(`toggle`,({newState:e})=>this.trapFocus(e===`open`))}trapFocus(e){document.querySelectorAll(`.main-frame, .sl-skip-link`).forEach(t=>{t.toggleAttribute(`inert`,e)})}};customElements.define(`sl-sidebar-pane`,e);</script><sl-sidebar-pane popover id="starlight__sidebar" class="sidebar-pane astro-uzeb4pnx"><div class="sidebar-content sl-flex astro-uzeb4pnx"><sl-sidebar-state-persist data-hash="0mff5y7" class="astro-ekgzknyn"><script aria-hidden="true">
+		(() => {
+			try {
+				if (!matchMedia('(min-width: 50em)').matches) return;
+				/** @type {HTMLElement | null} */
+				const target = document.querySelector('sl-sidebar-state-persist');
+				const state = JSON.parse(sessionStorage.getItem('sl-sidebar-state') || '0');
+				if (!target || !state || target.dataset.hash !== state.hash) return;
+				window._starlightScrollRestore = state.scroll;
+				customElements.define(
+					'sl-sidebar-restore',
+					class SidebarRestore extends HTMLElement {
+						connectedCallback() {
+							try {
+								const idx = parseInt(this.dataset.index || '');
+								const details = this.closest('details');
+								if (details && typeof state.open[idx] === 'boolean') details.open = state.open[idx];
+							} catch {}
+						}
+					}
+				);
+			} catch {}
+		})();
+	</script><ul class="top-level astro-en3jtwbt"><li class="astro-en3jtwbt"><a href="/docs/v6/" class="large astro-en3jtwbt"><span class="astro-en3jtwbt">Introduction</span></a></li><li class="astro-en3jtwbt"><details open class="astro-en3jtwbt"><summary class="astro-en3jtwbt"><span class="group-label astro-en3jtwbt"><span class="large astro-en3jtwbt">Representations</span></span><svg aria-hidden="true" class="caret astro-en3jtwbt astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="0"></sl-sidebar-restore><ul class="astro-en3jtwbt"><li class="astro-en3jtwbt"><a href="/docs/v6/representations/blob-surface/" aria-current="page" class="astro-en3jtwbt"><span class="astro-en3jtwbt">Blob surface</span></a></li></ul></details></li></ul><script aria-hidden="true">
+		(() => {
+			const scroller = document.getElementById('starlight__sidebar');
+			if (!window._starlightScrollRestore || !scroller) return;
+			scroller.scrollTop = window._starlightScrollRestore;
+			delete window._starlightScrollRestore;
+		})();
+	</script></sl-sidebar-state-persist><div class="md:sl-hidden"><div class="mobile-preferences sl-flex astro-ffm2zg3o"><div class="social-icons astro-ffm2zg3o"><a href="https://github.com/molstar/molstar" rel="me" class="sl-flex astro-agaip46g"><span class="sr-only astro-agaip46g">GitHub</span><svg aria-hidden="true" class="astro-agaip46g astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.08 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3Z"/></svg></a></div><label class="version-select astro-jcjov46q"><span class="sr-only astro-jcjov46q">Documentation version</span><select aria-label="Documentation version" class="astro-jcjov46q"><option value="/docs/v6/representations/blob-surface/" selected class="astro-jcjov46q">v6 (preview)</option><option value="/docs/v5/" class="astro-jcjov46q">v5 (latest)</option><option value="/docs/versions/" class="astro-jcjov46q">All versions…</option></select></label><starlight-theme-select><label style="--sl-select-width: 6.25em" class="astro-wn4ukewf"><span class="sr-only astro-wn4ukewf">Select theme</span><svg aria-hidden="true" class="icon label-icon astro-wn4ukewf astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg><select autocomplete="off" class="astro-wn4ukewf"><option value="dark" class="astro-wn4ukewf">Dark</option><option value="light" class="astro-wn4ukewf">Light</option><option value="auto" selected class="astro-wn4ukewf">Auto</option></select><svg aria-hidden="true" class="icon caret astro-wn4ukewf astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>
+	StarlightThemeProvider.updatePickers();
+</script></div></div></div></sl-sidebar-pane></nav><div class="main-frame astro-uzeb4pnx"><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="lg:sl-flex astro-6sghtrv3"><aside class="right-sidebar-container print:hidden astro-6sghtrv3"><div class="right-sidebar astro-6sghtrv3"><div class="lg:sl-hidden astro-hl3d5cpk"><mobile-starlight-toc data-min-h="2" data-max-h="3" class="astro-hnhseaq2"><nav aria-labelledby="starlight__on-this-page--mobile" class="astro-hnhseaq2"><details id="starlight__mobile-toc" class="astro-hnhseaq2"><summary id="starlight__on-this-page--mobile" class="sl-flex astro-hnhseaq2"><span class="toggle sl-flex astro-hnhseaq2">On this page<svg aria-hidden="true" class="caret astro-hnhseaq2 astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></span><span class="display-current astro-hnhseaq2"></span></summary><div class="dropdown astro-hnhseaq2"><ul class="isMobile astro-kgs7m72k" style="--depth: 0;"><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#_top" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">Overview</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#how-atoms-become-blobs" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">How atoms become blobs</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#grouping-methods" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">Grouping methods</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#parameters" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">Parameters</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#cost" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">Cost</span></a></li></ul></div></details></nav></mobile-starlight-toc><script type="module" src="/docs/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js"></script></div><div class="right-sidebar-panel sl-hidden lg:sl-block astro-hl3d5cpk"><div class="sl-container astro-hl3d5cpk"><starlight-toc data-min-h="2" data-max-h="3"><nav aria-labelledby="starlight__on-this-page"><h2 id="starlight__on-this-page">On this page</h2><ul class="astro-kgs7m72k" style="--depth: 0;"><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#_top" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">Overview</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#how-atoms-become-blobs" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">How atoms become blobs</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#grouping-methods" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">Grouping methods</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#parameters" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">Parameters</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#cost" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">Cost</span></a></li></ul></nav></starlight-toc><script type="module" src="/docs/_astro/TableOfContents.astro_astro_type_script_index_0_lang.BpJaGz7G.js"></script></div></div></div></aside><div class="main-pane astro-6sghtrv3"><main data-pagefind-body class="astro-4cy6guw3" lang="en" dir="ltr"><div class="sl-banner astro-jn2z4vip" data-pagefind-ignore>This is the <strong>v6</strong> documentation, still in development. <a href="/docs/v5/">Switch to the v5 documentation</a>.</div><div class="content-panel astro-qnbnx34y"><div class="sl-container astro-qnbnx34y"><h1 id="_top" class="astro-uoquowvl">Blob surface</h1></div></div><div class="content-panel astro-qnbnx34y"><div class="sl-container astro-qnbnx34y"><div class="sl-markdown-content"><p>A blob surface is a coarse, smooth surface for large structures and simplified depictions. Atoms are grouped into a
+small number of clusters, a shape is fitted to each cluster, and the union of the shapes is polygonized. It shows the
+overall form of a complex, not its atomic detail, and stays cheap at millions of atoms.</p>
+<p>The representation is <code dir="auto">blob-surface</code>. It is part of <code dir="auto">DefaultRegistry</code>; a plugin that composes its own registry adds the
+<code dir="auto">BlobSurface</code> entry, which brings its default color theme (<code dir="auto">chain-id</code>) and size theme (<code dir="auto">physical</code>):</p>
+<div class="expressive-code"><link rel="stylesheet" href="/docs/_astro/ec.w36nc.css"><script type="module" src="/docs/_astro/ec.0vx5m.js"></script><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="ts"><code><div class="ec-line"><div class="code"><span style="--0:#C792EA;--1:#8844AE">import</span><span style="--0:#D6DEEB;--1:#403F53"> { BlobSurface } </span><span style="--0:#C792EA;--1:#8844AE">from</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">@molstar/plugin/registry/structure/blob-surface</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53">;</span></div></div><div class="ec-line"><div class="code">
+</div></div><div class="ec-line"><div class="code"><span style="--0:#C792EA;--1:#8844AE">const </span><span style="--0:#82AAFF;--1:#3B61B0">spec</span><span style="--0:#C792EA;--1:#8844AE"> = { plugin: { registry:</span><span style="--0:#D6DEEB;--1:#403F53"> [</span><span style="--0:#919F9F;--1:#5F636F">/* ... */</span><span style="--0:#D6DEEB;--1:#403F53"> BlobSurface]</span><span style="--0:#C792EA;--1:#8844AE"> } }</span><span style="--0:#D6DEEB;--1:#403F53">;</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="import { BlobSurface } from &#x27;@molstar/plugin/registry/structure/blob-surface&#x27;;const spec = { plugin: { registry: [/* ... */ BlobSurface] } };"><div></div></button></div></figure></div>
+<div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="ts"><code><div class="ec-line"><div class="code"><span style="--0:#C792EA;--1:#8844AE">await</span><span style="--0:#D6DEEB;--1:#403F53"> plugin</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#FAF39F;--1:#111111">builders</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#FAF39F;--1:#111111">structure</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#FAF39F;--1:#111111">representation</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">addRepresentation</span><span style="--0:#D6DEEB;--1:#403F53">(structure, {</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">  </span></span><span style="--0:#D6DEEB;--1:#403F53">type: </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">blob-surface</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">  </span></span><span style="--0:#D6DEEB;--1:#403F53">typeParams: { blobSize: </span><span style="--0:#F78C6C;--1:#AA0982">30</span><span style="--0:#D6DEEB;--1:#403F53">, blobMethod: { name: </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">emeans</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53">, params: { epochs: </span><span style="--0:#F78C6C;--1:#AA0982">2</span><span style="--0:#D6DEEB;--1:#403F53"> } } },</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">  </span></span><span style="--0:#D6DEEB;--1:#403F53">color: </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">chain-id</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">});</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="await plugin.builders.structure.representation.addRepresentation(structure, {  type: &#x27;blob-surface&#x27;,  typeParams: { blobSize: 30, blobMethod: { name: &#x27;emeans&#x27;, params: { epochs: 2 } } },  color: &#x27;chain-id&#x27;,});"><div></div></button></div></figure></div>
+<div class="sl-heading-wrapper level-h2"><h2 id="how-atoms-become-blobs">How atoms become blobs</h2><a class="sl-anchor-link" href="#how-atoms-become-blobs"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “How atoms become blobs”</span></a></div>
+<ol>
+<li><strong>Grouping.</strong> Atoms are binned on a grid of <code dir="auto">blobSize</code> Å cells, one group per occupied cell. The <code dir="auto">clustering</code> and
+<code dir="auto">emeans</code> methods then refine the groups: the bins’ centres are the seeds, and each atom moves to its nearest cluster
+centre.</li>
+<li><strong>Fitting.</strong> Each group gets an ellipsoid from its atoms’ covariance, inflated by their radii, or a
+spherical-harmonics radial boundary that can follow non-ellipsoidal shapes.</li>
+<li><strong>Surfacing.</strong> The blobs’ densities are summed on a grid of <code dir="auto">resolution</code> Å cells, and the surface is the isosurface
+of that sum. Each part of the surface is colored by the blob that contributes most there, through the blob’s
+representative atom (the one nearest its centre).</li>
+</ol>
+<div class="sl-heading-wrapper level-h2"><h2 id="grouping-methods">Grouping methods</h2><a class="sl-anchor-link" href="#grouping-methods"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Grouping methods”</span></a></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th><code dir="auto">blobMethod</code></th><th>What it does</th><th>Parameter</th></tr></thead><tbody><tr><td><code dir="auto">grid</code></td><td>One blob per occupied grid cell. Fastest; a compact group can be split in two.</td><td>none</td></tr><tr><td><code dir="auto">clustering</code></td><td>k-means (Lloyd’s algorithm) from the grid bins. The default.</td><td><code dir="auto">iterations</code>, 1</td></tr><tr><td><code dir="auto">emeans</code></td><td>Mini-batch e-means from the grid bins: closest to the best grouping.</td><td><code dir="auto">epochs</code>, 2</td></tr></tbody></table>
+<p>How close the grouping comes to the best possible one (k-means run until it converges), measured as the mean squared
+distance of the atoms to their cluster centre on structures of 1k to 1M atoms with <code dir="auto">blobSize</code> 30:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Method and passes</th><th>Above the best</th><th>Cost of the whole surface, relative to the default</th></tr></thead><tbody><tr><td><code dir="auto">grid</code></td><td>more than 1 k-means pass</td><td>about 0.4×</td></tr><tr><td><code dir="auto">clustering</code>, 1</td><td>18–29%</td><td>1× (1M atoms: about 0.3 s)</td></tr><tr><td><code dir="auto">clustering</code>, 2</td><td>10–16%</td><td>about 1.6×</td></tr><tr><td><code dir="auto">clustering</code>, 5</td><td>5–7%</td><td>not measured</td></tr><tr><td><code dir="auto">emeans</code>, 2</td><td>1–3%</td><td>about 2×</td></tr></tbody></table>
+<p>Two e-means epochs give rounder, more even blobs than five k-means iterations, at less cost. Use <code dir="auto">grid</code> for the fastest
+update (dragging <code dir="auto">blobSize</code>), <code dir="auto">clustering</code> for the default balance and <code dir="auto">emeans</code> where the blobs’ regularity matters.
+e-means is deterministic: the same structure and parameters always give the same blobs.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="parameters">Parameters</h2><a class="sl-anchor-link" href="#parameters"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Parameters”</span></a></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Parameter</th><th>Default</th><th>What it does</th></tr></thead><tbody><tr><td><code dir="auto">blobSize</code></td><td>30</td><td>The grid cell size in Å, and so the size and number of the blobs: larger means fewer, bigger blobs.</td></tr><tr><td><code dir="auto">blobMethod</code></td><td><code dir="auto">clustering</code></td><td>How atoms are grouped (see above).</td></tr><tr><td><code dir="auto">blobShape</code></td><td><code dir="auto">ellipsoid</code></td><td><code dir="auto">ellipsoid</code>, or <code dir="auto">sphericalHarmonics</code> with a <code dir="auto">degree</code> (2; higher follows the atoms more closely) and a <code dir="auto">regularization</code> (0.05; higher relaxes sparse groups towards a sphere).</td></tr><tr><td><code dir="auto">resolution</code></td><td>1</td><td>The surface grid’s cell size in Å.</td></tr><tr><td><code dir="auto">adjustResolution</code></td><td><code dir="auto">true</code></td><td>Coarsens <code dir="auto">resolution</code> to the blobs’ size, which is far larger than an atom’s. Turn it off to use <code dir="auto">resolution</code> as it is (costly with large blobs).</td></tr><tr><td><code dir="auto">radiusOffset</code></td><td>0</td><td>Added to the atom radii, in Å.</td></tr><tr><td><code dir="auto">smoothness</code></td><td>1.5</td><td>Lower is smoother.</td></tr><tr><td><code dir="auto">ignoreHydrogens</code></td><td><code dir="auto">false</code></td><td>Leaves hydrogens out (<code dir="auto">ignoreHydrogensVariant</code>: all of them, or the non-polar ones).</td></tr><tr><td><code dir="auto">traceOnly</code></td><td><code dir="auto">false</code></td><td>Uses only the trace atoms (C-alpha for proteins).</td></tr></tbody></table>
+<p>The representation’s visuals are <code dir="auto">blob-surface-mesh</code> (the default) and <code dir="auto">blob-surface-wireframe</code>; <code dir="auto">solidInterior</code> caps
+the surface where the near plane or a clip object cuts it.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="cost">Cost</h2><a class="sl-anchor-link" href="#cost"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Cost”</span></a></div>
+<p>At 1M atoms with the default parameters, the whole surface takes about 0.3 s, about half of it the k-means pass. A
+spherical-harmonics shape costs more as its degree grows, for its fit and the radius table each blob is drawn from: at
+1M atoms with <code dir="auto">clustering</code>, about 0.8 s at degree 2 and 1.2 s at degree 4. The surface grid’s size is set by
+<code dir="auto">resolution</code>, which <code dir="auto">adjustResolution</code> keeps proportional to the blobs.</p></div><footer class="sl-flex astro-fm5gqww5"><div class="meta sl-flex astro-fm5gqww5"></div><div class="pagination-links print:hidden astro-zwgddfdb" dir="ltr"><a href="/docs/v6/" rel="prev" class="astro-zwgddfdb"><svg aria-hidden="true" class="astro-zwgddfdb astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;"><path d="M17 11H9.41l3.3-3.29a1.004 1.004 0 1 0-1.42-1.42l-5 5a1 1 0 0 0-.21.33 1 1 0 0 0 0 .76 1 1 0 0 0 .21.33l5 5a1.002 1.002 0 0 0 1.639-.325 1 1 0 0 0-.219-1.095L9.41 13H17a1 1 0 0 0 0-2Z"/></svg><span class="astro-zwgddfdb">Previous<br class="astro-zwgddfdb"><span class="link-title astro-zwgddfdb">Introduction</span></span></a></div></footer></div></div></main></div></div></div></div></body></html>
