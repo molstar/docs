@@ -1,0 +1,80 @@
+# Mol*
+
+> Mol* shows proteins, nucleic acids, ligands and volumes in a web page, from the PDB, AlphaFold DB or a file, and knows
+> what is in them: assemblies, bonds, secondary structure, chain and residue names. It is the viewer of RCSB PDB and PDBe.
+
+There are two versions, and their code does not mix. **Before writing any**, read which one npm has:
+[which version to write](https://molstar.org/docs/v6/start/installation.md). Until 6 is there, write `molstar@5`, with the pages of v5 below.
+
+## Mol* 6
+
+- [A structure in a web page](https://molstar.org/docs/v6/start/in-a-page.md): A protein, a ligand or an AlphaFold model in one HTML file, nothing to install: the code, how to check it, your own file, what goes wrong.
+- [Installation](https://molstar.org/docs/v6/start/installation.md): Which version to write, 5 or 6, and what to install from npm: Struct*, the classic plugin and Viewer, or the library layers.
+- [Embedding Struct*](https://molstar.org/docs/v6/viewers/embedding-struct.md): Struct* in a page of your own: a picture said in parts, a scene, the canvas alone, the whole viewer or fewer tabs, one panel, your own colors.
+- Selections in the words of [PyMOL](https://molstar.org/docs/v6/selections/pymol.md), [VMD](https://molstar.org/docs/v6/selections/vmd.md), [ChimeraX](https://molstar.org/docs/v6/selections/chimerax.md): what is read, and what to write instead of what is not.
+- [MolViewSpec](https://molstar.org/docs/v6/molviewspec.md): Write and validate MolViewSpec with @molstar/mvs-builder, and load it into a plugin with @molstar/mvs.
+- [Seq*](https://molstar.org/docs/v6/viewers/seq.md): Seq*, the sequence viewer: SeqViewSpec, its packages and where its documentation is.
+- [Plugin composition](https://molstar.org/docs/v6/library/plugin-composition.md): How a v6 plugin gets its formats, representations, themes and presets, and how to make one with fewer.
+
+Beside the module, in the package, each at its version (6.0.0-dev.1 here; write the one you load):
+
+- [README.md](https://cdn.jsdelivr.net/npm/molstar@6.0.0-dev.1/README.md): the first page, and what to use for what.
+- [molstar-view.d.ts](https://cdn.jsdelivr.net/npm/molstar@6.0.0-dev.1/build/view/molstar-view.d.ts): the types, to check a page with.
+- [molstar-view.md](https://cdn.jsdelivr.net/npm/molstar@6.0.0-dev.1/build/view/molstar-view.md): the reference: each part, option, look and command.
+
+### More
+
+- [Mol* v6](https://molstar.org/docs/v6.md): What Mol* v6 is, how far along it is, and where to start.
+- [Blob surface](https://molstar.org/docs/v6/graphics/blob-surface.md): The blob-surface structure representation: how atoms become blobs, the grouping methods and blob shapes, the parameters, and what they cost.
+- [Colour and light](https://molstar.org/docs/v6/graphics/color-and-light.md): Light brighter than white, tone mapping, HDR screens and linear shading on the canvas: the settings, what they change and what they cost.
+- [Composition with a host renderer](https://molstar.org/docs/v6/graphics/composition.md): Draw your own WebGL or WebGPU content into Mol* frames, or Mol* frames into your targets, through an interface of platform types only.
+- [Writing a screen effect](https://molstar.org/docs/v6/graphics/effects.md): Add a full-screen effect to the canvas from outside Mol*: its descriptor, its WebGL and WebGPU programs, what it can read, and how it is listed.
+- [Driving the canvas from a host](https://molstar.org/docs/v6/graphics/host-sync.md): Draw a Mol* canvas from your own loop, follow its frames, place HTML over it, and hide what the molecule covers.
+- [Headless rendering](https://molstar.org/docs/v6/library/headless.md): Render Mol* images in Node with @molstar/engine-headless and its optional native backends.
+- [Video export](https://molstar.org/docs/v6/library/video-export.md): Export an animation as a video: what each setting does and costs, which are fastest, and how to call it from code.
+- [A story in a web page](https://molstar.org/docs/v6/molviewspec/story-in-a-page.md): A MolViewSpec story in an article, a course page or a site of your own: the scene in 3D, its text and its steps, by an iframe or one tag.
+- [Selections and commands](https://molstar.org/docs/v6/selections.md): Saying which atoms you mean in Mol*, in PyMOL's, VMD's or ChimeraX's words or in code: which to use where, and where each is described.
+- [Adding words](https://molstar.org/docs/v6/selections/adding-words.md): Words of your own in Mol*'s selections and commands: a name for a selection, a value for each residue, a command, from a page or an extension.
+- [Structure query languages](https://molstar.org/docs/v6/selections/query-language.md): MolQL and @molstar/struct-query-language: the builder, the MolScript parser, and the PyMOL, VMD, ChimeraX and Jmol transpilers.
+- [A first viewer](https://molstar.org/docs/v6/start/first-plugin.md): The v6 viewer Struct*, or the classic plugin and Viewer from v5, in a page: with a bundler or from the browser bundles; where the examples are.
+- [Migrating from v5](https://molstar.org/docs/v6/start/migrating-from-v5.md): The changes that affect most v5 code when it moves to Mol* v6, and where to find the full list.
+- [Command-line tools](https://molstar.org/docs/v6/tools/command-line.md): The mvs-render, cif2bcif and cifschema commands: installing and running them.
+- [Servers](https://molstar.org/docs/v6/tools/servers.md): The Mol* v6 server packages and their commands; what they serve is as in v5.
+- [Struct*](https://molstar.org/docs/v6/viewers/struct.md): Struct*, the new structure viewer on a headless plugin: its packages, installing and embedding it, and where its documentation is.
+
+## Mol* 5
+
+- [Installation](https://molstar.org/docs/v5.md)
+- [Convert CIF to BinaryCIF](https://molstar.org/docs/v5/data-access-tools/convert-to-bcif.md)
+- [Create Table from CCD](https://molstar.org/docs/v5/data-access-tools/create-ccd-table.md)
+- [Extract Ions from CCD](https://molstar.org/docs/v5/data-access-tools/extract-ccd-ions.md)
+- [Model Server](https://molstar.org/docs/v5/data-access-tools/model-server.md)
+- [Plugin State Server](https://molstar.org/docs/v5/data-access-tools/plugin-state-server.md)
+- [VolumeServer](https://molstar.org/docs/v5/data-access-tools/volume-server.md)
+- [VolumeServer Examples](https://molstar.org/docs/v5/data-access-tools/volume-server/examples.md)
+- [VolumeServer: How it works](https://molstar.org/docs/v5/data-access-tools/volume-server/how-it-works.md)
+- [VolumeServer: Response Data Format](https://molstar.org/docs/v5/data-access-tools/volume-server/response-data-format.md)
+- [Interactions extension](https://molstar.org/docs/v5/extensions/interactions.md)
+- [MolViewSpec](https://molstar.org/docs/v5/extensions/mvs.md)
+- [wwPDB StructConn extension](https://molstar.org/docs/v5/extensions/struct-conn.md)
+- [Tunnel Visualization Extension](https://molstar.org/docs/v5/extensions/tunnels.md)
+- [Exporting components](https://molstar.org/docs/v5/misc/exporting-components.md)
+- [Interesting PDB Entries](https://molstar.org/docs/v5/misc/interesting-pdb-entries.md)
+- [How CIF schemas work](https://molstar.org/docs/v5/plugin/cif-schemas.md)
+- [Building a Custom Library](https://molstar.org/docs/v5/plugin/custom-library.md)
+- [Plugin State Representation](https://molstar.org/docs/v5/plugin/data-state.md)
+- [Plugin Examples](https://molstar.org/docs/v5/plugin/examples.md)
+- [File Formats](https://molstar.org/docs/v5/plugin/file-formats.md)
+- [Creating Plugin Instance](https://molstar.org/docs/v5/plugin/instance.md)
+- [Markdown Extension Manager](https://molstar.org/docs/v5/plugin/managers/markdown-extensions.md)
+- [Selections](https://molstar.org/docs/v5/plugin/selections.md)
+- [Structure Superposition](https://molstar.org/docs/v5/plugin/superposition.md)
+- [Assign custom conformation to a Model](https://molstar.org/docs/v5/plugin/transforms/custom-conformation.md)
+- [Load Trajectory from a Custom Format](https://molstar.org/docs/v5/plugin/transforms/custom-trajectory.md)
+- [Viewer State Management](https://molstar.org/docs/v5/plugin/viewer-state.md)
+
+## Optional
+
+- [Apps and releases](https://molstar.org/docs/v6/contributing/apps-and-releases.md): Building and deploying the Mol* apps, and how a release is made.
+- [Tests](https://molstar.org/docs/v6/contributing/tests.md): The test lanes of the Mol* v6 repository: quick, medium and heavy, and the native backends.
+- [The workspace](https://molstar.org/docs/v6/contributing/workspace.md): Working in the Mol* v6 repository: setting up, the pnpm workspace and its rules, everyday commands.
