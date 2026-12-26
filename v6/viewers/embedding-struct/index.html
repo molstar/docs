@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en" dir="ltr" data-theme="dark" data-has-toc data-has-sidebar class="astro-4cy6guw3"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Embedding Struct* | Mol* Documentation</title><link rel="canonical" href="https://molstar.org/docs/v6/viewers/embedding-struct/"/><link rel="sitemap" href="/docs/sitemap-index.xml"/><link rel="shortcut icon" href="/docs/favicon.ico" type="image/x-icon"/><meta name="generator" content="Astro v7.4.5"/><meta name="generator" content="Starlight v0.42.8"/><meta property="og:title" content="Embedding Struct*"/><meta property="og:type" content="article"/><meta property="og:url" content="https://molstar.org/docs/v6/viewers/embedding-struct/"/><meta property="og:locale" content="en"/><meta property="og:description" content="Struct* in a page of your own: a picture said in parts, a scene, the canvas alone, the whole viewer or fewer tabs, one panel, your own colors."/><meta property="og:site_name" content="Mol* Documentation"/><meta name="twitter:card" content="summary_large_image"/><meta name="description" content="Struct* in a page of your own: a picture said in parts, a scene, the canvas alone, the whole viewer or fewer tabs, one panel, your own colors."/><script>
+<!DOCTYPE html><html lang="en" dir="ltr" data-theme="dark" data-has-toc data-has-sidebar class="astro-fl37pksw"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Embedding Struct* | Mol* Documentation</title><link rel="canonical" href="https://molstar.org/docs/v6/viewers/embedding-struct/"/><link rel="sitemap" href="/docs/sitemap-index.xml"/><link rel="shortcut icon" href="/docs/favicon.ico" type="image/x-icon"/><meta name="generator" content="Astro v7.4.7"/><meta name="generator" content="Starlight v0.42.8"/><meta property="og:title" content="Embedding Struct*"/><meta property="og:type" content="article"/><meta property="og:url" content="https://molstar.org/docs/v6/viewers/embedding-struct/"/><meta property="og:locale" content="en"/><meta property="og:description" content="Struct* in a page of your own: a picture said in parts, a scene, the canvas alone, the whole viewer or fewer tabs, one panel, your own colors."/><meta property="og:site_name" content="Mol* Documentation"/><meta name="twitter:card" content="summary_large_image"/><meta name="description" content="Struct* in a page of your own: a picture said in parts, a scene, the canvas alone, the whole viewer or fewer tabs, one panel, your own colors."/><script>
 	window.StarlightThemeProvider = (() => {
 		const storedTheme =
 			typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme');
@@ -24,9 +24,9 @@
 			},
 		};
 	})();
-</script><template id="theme-icons"><svg aria-hidden="true" class="light astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg aria-hidden="true" class="dark astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg aria-hidden="true" class="auto astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></template><link rel="stylesheet" href="/docs/_astro/print.ehPL0gv-.css" media="print"><link rel="stylesheet" href="/docs/_astro/common.C6DZ5E5O.css"><style>@layer starlight.components{svg:where(.astro-s2b5g7qz){color:var(--sl-icon-color);font-size:var(--sl-icon-size,1em);width:1em;height:1em;overflow:visible}}
-</style><script type="module" src="/docs/_astro/page.cNngjUgL.js"></script><style>@layer starlight.components{.card:where(.astro-rk6bc2pq){--sl-card-border:var(--sl-color-purple);--sl-card-bg:var(--sl-color-purple-low);border:1px solid var(--sl-color-gray-5);background-color:var(--sl-color-black);flex-direction:column;gap:clamp(.5rem,.125rem + 1vw,1rem);padding:clamp(1rem,.125rem + 3vw,2.5rem)}.card:where(.astro-rk6bc2pq):nth-child(4n+1){--sl-card-border:var(--sl-color-orange);--sl-card-bg:var(--sl-color-orange-low)}.card:where(.astro-rk6bc2pq):nth-child(4n+3){--sl-card-border:var(--sl-color-green);--sl-card-bg:var(--sl-color-green-low)}.card:where(.astro-rk6bc2pq):nth-child(4n+4){--sl-card-border:var(--sl-color-red);--sl-card-bg:var(--sl-color-red-low)}.card:where(.astro-rk6bc2pq):nth-child(4n+5){--sl-card-border:var(--sl-color-blue);--sl-card-bg:var(--sl-color-blue-low)}.title:where(.astro-rk6bc2pq){font-weight:600;font-size:var(--sl-text-h4);color:var(--sl-color-white);line-height:var(--sl-line-height-headings);align-items:center;gap:1rem}.card:where(.astro-rk6bc2pq) .icon:where(.astro-rk6bc2pq){border:1px solid var(--sl-card-border);background-color:var(--sl-card-bg);border-radius:.25rem;flex-shrink:0;padding:.2em}.card:where(.astro-rk6bc2pq) .body:where(.astro-rk6bc2pq){font-size:clamp(var(--sl-text-sm), calc(.5rem + 1vw), var(--sl-text-body));margin:0}.card-grid:where(.astro-7y25stl3){grid-template-columns:100%;gap:1rem;display:grid}.card-grid:where(.astro-7y25stl3)>*{margin-top:0!important}@media (width>=50rem){.card-grid:where(.astro-7y25stl3){grid-template-columns:1fr 1fr;gap:1.5rem}.stagger:where(.astro-7y25stl3){--stagger-height:5rem;padding-bottom:var(--stagger-height)}.stagger:where(.astro-7y25stl3)>:nth-child(2n){transform:translateY(var(--stagger-height))}}}
-</style></head><body class="astro-4cy6guw3"><a class="sl-skip-link astro-sxetpb74" href="#_top">Skip to content</a><div class="page sl-flex astro-uzeb4pnx"><header class="header astro-uzeb4pnx"><div class="header astro-n7dy4656"><div class="title-wrapper sl-flex astro-n7dy4656"><a href="/docs/" class="site-title sl-flex astro-qp6bvsq2"><span class="astro-qp6bvsq2" translate="no">Mol* Documentation</span></a></div><div class="sl-flex print:hidden astro-n7dy4656"><site-search class="astro-n7dy4656 astro-b3sjqhr6" data-translations="{&quot;placeholder&quot;:&quot;Search&quot;}"><button data-open-modal disabled aria-label="Search" aria-keyshortcuts="Control+K" class="astro-b3sjqhr6"><svg aria-hidden="true" class="astro-b3sjqhr6 astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21.71 20.29 18 16.61A9 9 0 1 0 16.61 18l3.68 3.68a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.39ZM11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z"/></svg><span class="sl-hidden md:sl-block astro-b3sjqhr6" aria-hidden="true">Search</span><kbd class="sl-hidden md:sl-flex astro-b3sjqhr6" style="display: none;"><kbd class="astro-b3sjqhr6">Ctrl</kbd><kbd class="astro-b3sjqhr6">K</kbd></kbd></button><dialog style="padding:0" aria-label="Search" class="astro-b3sjqhr6"><div class="dialog-frame sl-flex astro-b3sjqhr6"><button data-close-modal class="sl-flex md:sl-hidden astro-b3sjqhr6">Cancel</button><div class="search-container astro-b3sjqhr6"><div id="starlight__search" class="astro-b3sjqhr6"></div></div></div></dialog></site-search><script>
+</script><template id="theme-icons"><svg aria-hidden="true" class="light astro-2cgcvthz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg aria-hidden="true" class="dark astro-2cgcvthz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg aria-hidden="true" class="auto astro-2cgcvthz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></template><link rel="stylesheet" href="/docs/_astro/print.ehPL0gv-.css" media="print"><link rel="stylesheet" href="/docs/_astro/common.Bi66R8VT.css"><style>@layer starlight.components{svg:where(.astro-2cgcvthz){color:var(--sl-icon-color);font-size:var(--sl-icon-size,1em);width:1em;height:1em;overflow:visible}}
+</style><script type="module" src="/docs/_astro/page.cNngjUgL.js"></script><style>@layer starlight.components{.card:where(.astro-dssufb53){--sl-card-border:var(--sl-color-purple);--sl-card-bg:var(--sl-color-purple-low);border:1px solid var(--sl-color-gray-5);background-color:var(--sl-color-black);flex-direction:column;gap:clamp(.5rem,.125rem + 1vw,1rem);padding:clamp(1rem,.125rem + 3vw,2.5rem)}.card:where(.astro-dssufb53):nth-child(4n+1){--sl-card-border:var(--sl-color-orange);--sl-card-bg:var(--sl-color-orange-low)}.card:where(.astro-dssufb53):nth-child(4n+3){--sl-card-border:var(--sl-color-green);--sl-card-bg:var(--sl-color-green-low)}.card:where(.astro-dssufb53):nth-child(4n+4){--sl-card-border:var(--sl-color-red);--sl-card-bg:var(--sl-color-red-low)}.card:where(.astro-dssufb53):nth-child(4n+5){--sl-card-border:var(--sl-color-blue);--sl-card-bg:var(--sl-color-blue-low)}.title:where(.astro-dssufb53){font-weight:600;font-size:var(--sl-text-h4);color:var(--sl-color-white);line-height:var(--sl-line-height-headings);align-items:center;gap:1rem}.card:where(.astro-dssufb53) .icon:where(.astro-dssufb53){border:1px solid var(--sl-card-border);background-color:var(--sl-card-bg);border-radius:.25rem;flex-shrink:0;padding:.2em}.card:where(.astro-dssufb53) .body:where(.astro-dssufb53){font-size:clamp(var(--sl-text-sm), calc(.5rem + 1vw), var(--sl-text-body));margin:0}.card-grid:where(.astro-tlw6rxbo){grid-template-columns:100%;gap:1rem;display:grid}.card-grid:where(.astro-tlw6rxbo)>*{margin-top:0!important}@media (width>=50rem){.card-grid:where(.astro-tlw6rxbo){grid-template-columns:1fr 1fr;gap:1.5rem}.stagger:where(.astro-tlw6rxbo){--stagger-height:5rem;padding-bottom:var(--stagger-height)}.stagger:where(.astro-tlw6rxbo)>:nth-child(2n){transform:translateY(var(--stagger-height))}}}
+</style></head><body class="astro-fl37pksw"><a class="sl-skip-link astro-lv7geqaq" href="#_top">Skip to content</a><div class="page sl-flex astro-ho7qx2l5"><header class="header astro-ho7qx2l5"><div class="header astro-fl3veu7b"><div class="title-wrapper sl-flex astro-fl3veu7b"><a href="/docs/" class="site-title sl-flex astro-dxrshxbi"><span class="astro-dxrshxbi" translate="no">Mol* Documentation</span></a></div><div class="sl-flex print:hidden astro-fl3veu7b"><site-search class="astro-fl3veu7b astro-52taw4tx" data-translations="{&quot;placeholder&quot;:&quot;Search&quot;}"><button data-open-modal disabled aria-label="Search" aria-keyshortcuts="Control+K" class="astro-52taw4tx"><svg aria-hidden="true" class="astro-52taw4tx astro-2cgcvthz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21.71 20.29 18 16.61A9 9 0 1 0 16.61 18l3.68 3.68a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.39ZM11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z"/></svg><span class="sl-hidden md:sl-block astro-52taw4tx" aria-hidden="true">Search</span><kbd class="sl-hidden md:sl-flex astro-52taw4tx" style="display: none;"><kbd class="astro-52taw4tx">Ctrl</kbd><kbd class="astro-52taw4tx">K</kbd></kbd></button><dialog style="padding:0" aria-label="Search" class="astro-52taw4tx"><div class="dialog-frame sl-flex astro-52taw4tx"><button data-close-modal class="sl-flex md:sl-hidden astro-52taw4tx">Cancel</button><div class="search-container astro-52taw4tx"><div id="starlight__search" class="astro-52taw4tx"></div></div></div></dialog></site-search><script>
 	(() => {
 		const openBtn = document.querySelector('button[data-open-modal]');
 		const shortcut = openBtn?.querySelector('kbd');
@@ -38,9 +38,9 @@
 		}
 		shortcut.style.display = '';
 	})();
-</script><script type="module" src="/docs/_astro/Search.astro_astro_type_script_index_0_lang.CFuXItk_.js"></script></div><div class="sl-hidden md:sl-flex print:hidden right-group astro-n7dy4656"><div class="sl-flex social-icons astro-n7dy4656"><a href="https://github.com/molstar/molstar" rel="me" class="sl-flex astro-agaip46g"><span class="sr-only astro-agaip46g">GitHub</span><svg aria-hidden="true" class="astro-agaip46g astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.08 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3Z"/></svg></a></div><label class="version-select astro-jcjov46q"><span class="sr-only astro-jcjov46q">Documentation version</span><select aria-label="Documentation version" class="astro-jcjov46q"><option value="/docs/v6/viewers/embedding-struct/" selected class="astro-jcjov46q">v6 (preview)</option><option value="/docs/v5/" class="astro-jcjov46q">v5 (latest)</option><option value="/docs/versions/" class="astro-jcjov46q">All versions…</option></select></label><script type="module">for(let e of document.querySelectorAll(`.version-select select`))e.addEventListener(`change`,()=>{window.location.assign(e.value)});</script><starlight-theme-select><label style="--sl-select-width: 6.25em" class="astro-wn4ukewf"><span class="sr-only astro-wn4ukewf">Select theme</span><svg aria-hidden="true" class="icon label-icon astro-wn4ukewf astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg><select autocomplete="off" class="astro-wn4ukewf"><option value="dark" class="astro-wn4ukewf">Dark</option><option value="light" class="astro-wn4ukewf">Light</option><option value="auto" selected class="astro-wn4ukewf">Auto</option></select><svg aria-hidden="true" class="icon caret astro-wn4ukewf astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>
+</script><script type="module" src="/docs/_astro/Search.astro_astro_type_script_index_0_lang.DrAUzxJq.js"></script></div><div class="sl-hidden md:sl-flex print:hidden right-group astro-fl3veu7b"><div class="sl-flex social-icons astro-fl3veu7b"><a href="https://github.com/molstar/molstar" rel="me" class="sl-flex astro-vvb3uhyd"><span class="sr-only astro-vvb3uhyd">GitHub</span><svg aria-hidden="true" class="astro-vvb3uhyd astro-2cgcvthz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.08 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3Z"/></svg></a></div><label class="version-select astro-jcjov46q"><span class="sr-only astro-jcjov46q">Documentation version</span><select aria-label="Documentation version" class="astro-jcjov46q"><option value="/docs/v6/viewers/embedding-struct/" selected class="astro-jcjov46q">v6 (preview)</option><option value="/docs/v5/" class="astro-jcjov46q">v5 (latest)</option><option value="/docs/versions/" class="astro-jcjov46q">All versions…</option></select></label><script type="module">for(let e of document.querySelectorAll(`.version-select select`))e.addEventListener(`change`,()=>{window.location.assign(e.value)});</script><starlight-theme-select><label style="--sl-select-width: 6.25em" class="astro-rnplo6lo"><span class="sr-only astro-rnplo6lo">Select theme</span><svg aria-hidden="true" class="icon label-icon astro-rnplo6lo astro-2cgcvthz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg><select autocomplete="off" class="astro-rnplo6lo"><option value="dark" class="astro-rnplo6lo">Dark</option><option value="light" class="astro-rnplo6lo">Light</option><option value="auto" selected class="astro-rnplo6lo">Auto</option></select><svg aria-hidden="true" class="icon caret astro-rnplo6lo astro-2cgcvthz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>
 	StarlightThemeProvider.updatePickers();
-</script><script type="module">var e=`starlight-theme`,t=e=>e===`auto`||e===`dark`||e===`light`?e:`auto`,n=()=>t(typeof localStorage<`u`&&localStorage.getItem(e));function r(t){typeof localStorage<`u`&&localStorage.setItem(e,t===`light`||t===`dark`?t:``)}var i=()=>matchMedia(`(prefers-color-scheme: light)`).matches?`light`:`dark`;function a(e){StarlightThemeProvider.updatePickers(e),document.documentElement.dataset.theme=e===`auto`?i():e,r(e)}matchMedia(`(prefers-color-scheme: light)`).addEventListener(`change`,()=>{n()===`auto`&&a(`auto`)});var o=class extends HTMLElement{constructor(){super(),a(n()),this.querySelector(`select`)?.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&a(t(e.currentTarget.value))})}};customElements.define(`starlight-theme-select`,o);</script><script type="module">var e=class extends HTMLElement{constructor(){super();let e=this.querySelector(`select`);e&&(e.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&(window.location.pathname=e.currentTarget.value)}),window.addEventListener(`pageshow`,t=>{if(!t.persisted)return;let n=e.querySelector(`option[selected]`)?.index;n!==e.selectedIndex&&(e.selectedIndex=n??0)}))}};customElements.define(`starlight-lang-select`,e);</script></div></div></header><nav class="sidebar print:hidden astro-uzeb4pnx" aria-label="Main"><button popovertarget="starlight__sidebar" class="sl-menu-button sl-flex md:sl-hidden print:hidden astro-nliybd63"><svg aria-hidden="true" class="open-menu astro-nliybd63 astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M3 8h18a1 1 0 1 0 0-2H3a1 1 0 0 0 0 2Zm18 8H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Zm0-5H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Z"/></svg><svg aria-hidden="true" class="close-menu astro-nliybd63 astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="m13.41 12 6.3-6.29a1.004 1.004 0 1 0-1.42-1.42L12 10.59l-6.29-6.3a1.004 1.004 0 0 0-1.42 1.42l6.3 6.29-6.3 6.29a1 1 0 0 0 0 1.42.998.998 0 0 0 1.42 0l6.29-6.3 6.29 6.3a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.42L13.41 12Z"/></svg><span class="sr-only astro-nliybd63">Menu</span></button><script type="module">var e=class extends HTMLElement{constructor(){super();let e=matchMedia(`(min-width: 50em)`),t=()=>{this.popover=e.matches?null:`auto`};t(),e.addEventListener(`change`,()=>t()),this.addEventListener(`toggle`,({newState:e})=>this.trapFocus(e===`open`))}trapFocus(e){document.querySelectorAll(`.main-frame, .sl-skip-link`).forEach(t=>{t.toggleAttribute(`inert`,e)})}};customElements.define(`sl-sidebar-pane`,e);</script><sl-sidebar-pane popover id="starlight__sidebar" class="sidebar-pane astro-uzeb4pnx"><div class="sidebar-content sl-flex astro-uzeb4pnx"><sl-sidebar-state-persist data-hash="0dswrr9" class="astro-ekgzknyn"><script aria-hidden="true">
+</script><script type="module">var e=`starlight-theme`,t=e=>e===`auto`||e===`dark`||e===`light`?e:`auto`,n=()=>t(typeof localStorage<`u`&&localStorage.getItem(e));function r(t){typeof localStorage<`u`&&localStorage.setItem(e,t===`light`||t===`dark`?t:``)}var i=()=>matchMedia(`(prefers-color-scheme: light)`).matches?`light`:`dark`;function a(e){StarlightThemeProvider.updatePickers(e),document.documentElement.dataset.theme=e===`auto`?i():e,r(e)}matchMedia(`(prefers-color-scheme: light)`).addEventListener(`change`,()=>{n()===`auto`&&a(`auto`)});var o=class extends HTMLElement{constructor(){super(),a(n()),this.querySelector(`select`)?.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&a(t(e.currentTarget.value))})}};customElements.define(`starlight-theme-select`,o);</script><script type="module">var e=class extends HTMLElement{constructor(){super();let e=this.querySelector(`select`);e&&(e.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&(window.location.pathname=e.currentTarget.value)}),window.addEventListener(`pageshow`,t=>{if(!t.persisted)return;let n=e.querySelector(`option[selected]`)?.index;n!==e.selectedIndex&&(e.selectedIndex=n??0)}))}};customElements.define(`starlight-lang-select`,e);</script></div></div></header><nav class="sidebar print:hidden astro-ho7qx2l5" aria-label="Main"><button popovertarget="starlight__sidebar" class="sl-menu-button sl-flex md:sl-hidden print:hidden astro-zcf6rb4o"><svg aria-hidden="true" class="open-menu astro-zcf6rb4o astro-2cgcvthz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M3 8h18a1 1 0 1 0 0-2H3a1 1 0 0 0 0 2Zm18 8H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Zm0-5H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Z"/></svg><svg aria-hidden="true" class="close-menu astro-zcf6rb4o astro-2cgcvthz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="m13.41 12 6.3-6.29a1.004 1.004 0 1 0-1.42-1.42L12 10.59l-6.29-6.3a1.004 1.004 0 0 0-1.42 1.42l6.3 6.29-6.3 6.29a1 1 0 0 0 0 1.42.998.998 0 0 0 1.42 0l6.29-6.3 6.29 6.3a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.42L13.41 12Z"/></svg><span class="sr-only astro-zcf6rb4o">Menu</span></button><script type="module">var e=class extends HTMLElement{constructor(){super();let e=matchMedia(`(min-width: 50em)`),t=()=>{this.popover=e.matches?null:`auto`};t(),e.addEventListener(`change`,()=>t()),this.addEventListener(`toggle`,({newState:e})=>this.trapFocus(e===`open`))}trapFocus(e){document.querySelectorAll(`.main-frame, .sl-skip-link`).forEach(t=>{t.toggleAttribute(`inert`,e)})}};customElements.define(`sl-sidebar-pane`,e);</script><sl-sidebar-pane popover id="starlight__sidebar" class="sidebar-pane astro-ho7qx2l5"><div class="sidebar-content sl-flex astro-ho7qx2l5"><sl-sidebar-state-persist data-hash="0dswrr9" class="astro-hg3i46sx"><script aria-hidden="true">
 		(() => {
 			try {
 				if (!matchMedia('(min-width: 50em)').matches) return;
@@ -63,89 +63,89 @@
 				);
 			} catch {}
 		})();
-	</script><ul class="top-level astro-en3jtwbt"><li class="astro-en3jtwbt"><a href="/docs/v6/" class="large astro-en3jtwbt"><span class="astro-en3jtwbt">Introduction</span></a></li><li class="astro-en3jtwbt"><details open class="astro-en3jtwbt"><summary class="astro-en3jtwbt"><span class="group-label astro-en3jtwbt"><span class="large astro-en3jtwbt">Start here</span></span><svg aria-hidden="true" class="caret astro-en3jtwbt astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="0"></sl-sidebar-restore><ul class="astro-en3jtwbt"><li class="astro-en3jtwbt"><a href="/docs/v6/start/installation/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">Installation</span></a></li><li class="astro-en3jtwbt"><a href="/docs/v6/start/in-a-page/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">A structure in a page</span></a></li><li class="astro-en3jtwbt"><a href="/docs/v6/start/first-plugin/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">A first viewer</span></a></li><li class="astro-en3jtwbt"><a href="/docs/v6/start/migrating-from-v5/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">Migrating from v5</span></a></li></ul></details></li><li class="astro-en3jtwbt"><details open class="astro-en3jtwbt"><summary class="astro-en3jtwbt"><span class="group-label astro-en3jtwbt"><span class="large astro-en3jtwbt">Viewers</span></span><svg aria-hidden="true" class="caret astro-en3jtwbt astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="1"></sl-sidebar-restore><ul class="astro-en3jtwbt"><li class="astro-en3jtwbt"><a href="/docs/v6/viewers/struct/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">Struct*</span></a></li><li class="astro-en3jtwbt"><a href="/docs/v6/viewers/embedding-struct/" aria-current="page" class="astro-en3jtwbt"><span class="astro-en3jtwbt">Embedding Struct*</span></a></li><li class="astro-en3jtwbt"><a href="/docs/v6/viewers/seq/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">Seq*</span></a></li><li class="astro-en3jtwbt"><a href="https://molstar.org/ui-storybook/" class="astro-en3jtwbt" target="_blank"><span class="astro-en3jtwbt">UI Storybook</span></a></li></ul></details></li><li class="astro-en3jtwbt"><details open class="astro-en3jtwbt"><summary class="astro-en3jtwbt"><span class="group-label astro-en3jtwbt"><span class="large astro-en3jtwbt">Selections and commands</span></span><svg aria-hidden="true" class="caret astro-en3jtwbt astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="2"></sl-sidebar-restore><ul class="astro-en3jtwbt"><li class="astro-en3jtwbt"><a href="/docs/v6/selections/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">Overview</span></a></li><li class="astro-en3jtwbt"><a href="/docs/v6/selections/pymol/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">PyMOL</span></a></li><li class="astro-en3jtwbt"><a href="/docs/v6/selections/vmd/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">VMD</span></a></li><li class="astro-en3jtwbt"><a href="/docs/v6/selections/chimerax/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">ChimeraX</span></a></li><li class="astro-en3jtwbt"><a href="/docs/v6/selections/adding-words/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">Adding words</span></a></li><li class="astro-en3jtwbt"><a href="/docs/v6/selections/query-language/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">Query languages in code</span></a></li></ul></details></li><li class="astro-en3jtwbt"><details open class="astro-en3jtwbt"><summary class="astro-en3jtwbt"><span class="group-label astro-en3jtwbt"><span class="large astro-en3jtwbt">MolViewSpec</span></span><svg aria-hidden="true" class="caret astro-en3jtwbt astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="3"></sl-sidebar-restore><ul class="astro-en3jtwbt"><li class="astro-en3jtwbt"><a href="/docs/v6/molviewspec/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">Writing and loading</span></a></li><li class="astro-en3jtwbt"><a href="/docs/v6/molviewspec/story-in-a-page/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">A story in a web page</span></a></li></ul></details></li><li class="astro-en3jtwbt"><details open class="astro-en3jtwbt"><summary class="astro-en3jtwbt"><span class="group-label astro-en3jtwbt"><span class="large astro-en3jtwbt">Library</span></span><svg aria-hidden="true" class="caret astro-en3jtwbt astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="4"></sl-sidebar-restore><ul class="astro-en3jtwbt"><li class="astro-en3jtwbt"><a href="/docs/v6/library/plugin-composition/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">Plugin composition</span></a></li><li class="astro-en3jtwbt"><a href="/docs/v6/library/headless/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">Headless rendering</span></a></li><li class="astro-en3jtwbt"><a href="/docs/v6/library/video-export/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">Video export</span></a></li></ul></details></li><li class="astro-en3jtwbt"><details class="astro-en3jtwbt"><summary class="astro-en3jtwbt"><span class="group-label astro-en3jtwbt"><span class="large astro-en3jtwbt">Graphics</span></span><svg aria-hidden="true" class="caret astro-en3jtwbt astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="5"></sl-sidebar-restore><ul class="astro-en3jtwbt"><li class="astro-en3jtwbt"><a href="/docs/v6/graphics/host-sync/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">Driving the canvas</span></a></li><li class="astro-en3jtwbt"><a href="/docs/v6/graphics/composition/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">Composition with a host renderer</span></a></li><li class="astro-en3jtwbt"><a href="/docs/v6/graphics/effects/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">Writing a screen effect</span></a></li><li class="astro-en3jtwbt"><a href="/docs/v6/graphics/color-and-light/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">Colour and light</span></a></li><li class="astro-en3jtwbt"><a href="/docs/v6/graphics/blob-surface/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">Blob surface</span></a></li></ul></details></li><li class="astro-en3jtwbt"><details class="astro-en3jtwbt"><summary class="astro-en3jtwbt"><span class="group-label astro-en3jtwbt"><span class="large astro-en3jtwbt">Tools and servers</span></span><svg aria-hidden="true" class="caret astro-en3jtwbt astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="6"></sl-sidebar-restore><ul class="astro-en3jtwbt"><li class="astro-en3jtwbt"><a href="/docs/v6/tools/command-line/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">Command-line tools</span></a></li><li class="astro-en3jtwbt"><a href="/docs/v6/tools/servers/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">Servers</span></a></li></ul></details></li><li class="astro-en3jtwbt"><details class="astro-en3jtwbt"><summary class="astro-en3jtwbt"><span class="group-label astro-en3jtwbt"><span class="large astro-en3jtwbt">Contributing</span></span><svg aria-hidden="true" class="caret astro-en3jtwbt astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="7"></sl-sidebar-restore><ul class="astro-en3jtwbt"><li class="astro-en3jtwbt"><a href="/docs/v6/contributing/workspace/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">The workspace</span></a></li><li class="astro-en3jtwbt"><a href="/docs/v6/contributing/tests/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">Tests</span></a></li><li class="astro-en3jtwbt"><a href="/docs/v6/contributing/apps-and-releases/" class="astro-en3jtwbt"><span class="astro-en3jtwbt">Apps and releases</span></a></li></ul></details></li></ul><script aria-hidden="true">
+	</script><ul class="top-level astro-ixxdp5sn"><li class="astro-ixxdp5sn"><a href="/docs/v6/" class="large astro-ixxdp5sn"><span class="astro-ixxdp5sn">Introduction</span></a></li><li class="astro-ixxdp5sn"><details open class="astro-ixxdp5sn"><summary class="astro-ixxdp5sn"><span class="group-label astro-ixxdp5sn"><span class="large astro-ixxdp5sn">Start here</span></span><svg aria-hidden="true" class="caret astro-ixxdp5sn astro-2cgcvthz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="0"></sl-sidebar-restore><ul class="astro-ixxdp5sn"><li class="astro-ixxdp5sn"><a href="/docs/v6/start/installation/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">Installation</span></a></li><li class="astro-ixxdp5sn"><a href="/docs/v6/start/in-a-page/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">A structure in a page</span></a></li><li class="astro-ixxdp5sn"><a href="/docs/v6/start/first-plugin/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">A first viewer</span></a></li><li class="astro-ixxdp5sn"><a href="/docs/v6/start/migrating-from-v5/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">Migrating from v5</span></a></li></ul></details></li><li class="astro-ixxdp5sn"><details open class="astro-ixxdp5sn"><summary class="astro-ixxdp5sn"><span class="group-label astro-ixxdp5sn"><span class="large astro-ixxdp5sn">Viewers</span></span><svg aria-hidden="true" class="caret astro-ixxdp5sn astro-2cgcvthz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="1"></sl-sidebar-restore><ul class="astro-ixxdp5sn"><li class="astro-ixxdp5sn"><a href="/docs/v6/viewers/struct/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">Struct*</span></a></li><li class="astro-ixxdp5sn"><a href="/docs/v6/viewers/embedding-struct/" aria-current="page" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">Embedding Struct*</span></a></li><li class="astro-ixxdp5sn"><a href="/docs/v6/viewers/seq/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">Seq*</span></a></li><li class="astro-ixxdp5sn"><a href="https://molstar.org/ui-storybook/" class="astro-ixxdp5sn" target="_blank"><span class="astro-ixxdp5sn">UI Storybook</span></a></li></ul></details></li><li class="astro-ixxdp5sn"><details open class="astro-ixxdp5sn"><summary class="astro-ixxdp5sn"><span class="group-label astro-ixxdp5sn"><span class="large astro-ixxdp5sn">Selections and commands</span></span><svg aria-hidden="true" class="caret astro-ixxdp5sn astro-2cgcvthz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="2"></sl-sidebar-restore><ul class="astro-ixxdp5sn"><li class="astro-ixxdp5sn"><a href="/docs/v6/selections/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">Overview</span></a></li><li class="astro-ixxdp5sn"><a href="/docs/v6/selections/pymol/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">PyMOL</span></a></li><li class="astro-ixxdp5sn"><a href="/docs/v6/selections/vmd/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">VMD</span></a></li><li class="astro-ixxdp5sn"><a href="/docs/v6/selections/chimerax/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">ChimeraX</span></a></li><li class="astro-ixxdp5sn"><a href="/docs/v6/selections/adding-words/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">Adding words</span></a></li><li class="astro-ixxdp5sn"><a href="/docs/v6/selections/query-language/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">Query languages in code</span></a></li></ul></details></li><li class="astro-ixxdp5sn"><details open class="astro-ixxdp5sn"><summary class="astro-ixxdp5sn"><span class="group-label astro-ixxdp5sn"><span class="large astro-ixxdp5sn">MolViewSpec</span></span><svg aria-hidden="true" class="caret astro-ixxdp5sn astro-2cgcvthz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="3"></sl-sidebar-restore><ul class="astro-ixxdp5sn"><li class="astro-ixxdp5sn"><a href="/docs/v6/molviewspec/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">Writing and loading</span></a></li><li class="astro-ixxdp5sn"><a href="/docs/v6/molviewspec/story-in-a-page/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">A story in a web page</span></a></li></ul></details></li><li class="astro-ixxdp5sn"><details open class="astro-ixxdp5sn"><summary class="astro-ixxdp5sn"><span class="group-label astro-ixxdp5sn"><span class="large astro-ixxdp5sn">Library</span></span><svg aria-hidden="true" class="caret astro-ixxdp5sn astro-2cgcvthz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="4"></sl-sidebar-restore><ul class="astro-ixxdp5sn"><li class="astro-ixxdp5sn"><a href="/docs/v6/library/plugin-composition/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">Plugin composition</span></a></li><li class="astro-ixxdp5sn"><a href="/docs/v6/library/headless/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">Headless rendering</span></a></li><li class="astro-ixxdp5sn"><a href="/docs/v6/library/video-export/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">Video export</span></a></li></ul></details></li><li class="astro-ixxdp5sn"><details class="astro-ixxdp5sn"><summary class="astro-ixxdp5sn"><span class="group-label astro-ixxdp5sn"><span class="large astro-ixxdp5sn">Graphics</span></span><svg aria-hidden="true" class="caret astro-ixxdp5sn astro-2cgcvthz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="5"></sl-sidebar-restore><ul class="astro-ixxdp5sn"><li class="astro-ixxdp5sn"><a href="/docs/v6/graphics/host-sync/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">Driving the canvas</span></a></li><li class="astro-ixxdp5sn"><a href="/docs/v6/graphics/composition/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">Composition with a host renderer</span></a></li><li class="astro-ixxdp5sn"><a href="/docs/v6/graphics/effects/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">Writing a screen effect</span></a></li><li class="astro-ixxdp5sn"><a href="/docs/v6/graphics/color-and-light/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">Colour and light</span></a></li><li class="astro-ixxdp5sn"><a href="/docs/v6/graphics/blob-surface/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">Blob surface</span></a></li></ul></details></li><li class="astro-ixxdp5sn"><details class="astro-ixxdp5sn"><summary class="astro-ixxdp5sn"><span class="group-label astro-ixxdp5sn"><span class="large astro-ixxdp5sn">Tools and servers</span></span><svg aria-hidden="true" class="caret astro-ixxdp5sn astro-2cgcvthz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="6"></sl-sidebar-restore><ul class="astro-ixxdp5sn"><li class="astro-ixxdp5sn"><a href="/docs/v6/tools/command-line/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">Command-line tools</span></a></li><li class="astro-ixxdp5sn"><a href="/docs/v6/tools/servers/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">Servers</span></a></li></ul></details></li><li class="astro-ixxdp5sn"><details class="astro-ixxdp5sn"><summary class="astro-ixxdp5sn"><span class="group-label astro-ixxdp5sn"><span class="large astro-ixxdp5sn">Contributing</span></span><svg aria-hidden="true" class="caret astro-ixxdp5sn astro-2cgcvthz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="7"></sl-sidebar-restore><ul class="astro-ixxdp5sn"><li class="astro-ixxdp5sn"><a href="/docs/v6/contributing/workspace/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">The workspace</span></a></li><li class="astro-ixxdp5sn"><a href="/docs/v6/contributing/tests/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">Tests</span></a></li><li class="astro-ixxdp5sn"><a href="/docs/v6/contributing/apps-and-releases/" class="astro-ixxdp5sn"><span class="astro-ixxdp5sn">Apps and releases</span></a></li></ul></details></li></ul><script aria-hidden="true">
 		(() => {
 			const scroller = document.getElementById('starlight__sidebar');
 			if (!window._starlightScrollRestore || !scroller) return;
 			scroller.scrollTop = window._starlightScrollRestore;
 			delete window._starlightScrollRestore;
 		})();
-	</script></sl-sidebar-state-persist><div class="md:sl-hidden"><div class="mobile-preferences sl-flex astro-ffm2zg3o"><div class="social-icons astro-ffm2zg3o"><a href="https://github.com/molstar/molstar" rel="me" class="sl-flex astro-agaip46g"><span class="sr-only astro-agaip46g">GitHub</span><svg aria-hidden="true" class="astro-agaip46g astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.08 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3Z"/></svg></a></div><label class="version-select astro-jcjov46q"><span class="sr-only astro-jcjov46q">Documentation version</span><select aria-label="Documentation version" class="astro-jcjov46q"><option value="/docs/v6/viewers/embedding-struct/" selected class="astro-jcjov46q">v6 (preview)</option><option value="/docs/v5/" class="astro-jcjov46q">v5 (latest)</option><option value="/docs/versions/" class="astro-jcjov46q">All versions…</option></select></label><starlight-theme-select><label style="--sl-select-width: 6.25em" class="astro-wn4ukewf"><span class="sr-only astro-wn4ukewf">Select theme</span><svg aria-hidden="true" class="icon label-icon astro-wn4ukewf astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg><select autocomplete="off" class="astro-wn4ukewf"><option value="dark" class="astro-wn4ukewf">Dark</option><option value="light" class="astro-wn4ukewf">Light</option><option value="auto" selected class="astro-wn4ukewf">Auto</option></select><svg aria-hidden="true" class="icon caret astro-wn4ukewf astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>
+	</script></sl-sidebar-state-persist><div class="md:sl-hidden"><div class="mobile-preferences sl-flex astro-vb6gydrk"><div class="social-icons astro-vb6gydrk"><a href="https://github.com/molstar/molstar" rel="me" class="sl-flex astro-vvb3uhyd"><span class="sr-only astro-vvb3uhyd">GitHub</span><svg aria-hidden="true" class="astro-vvb3uhyd astro-2cgcvthz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.08 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3Z"/></svg></a></div><label class="version-select astro-jcjov46q"><span class="sr-only astro-jcjov46q">Documentation version</span><select aria-label="Documentation version" class="astro-jcjov46q"><option value="/docs/v6/viewers/embedding-struct/" selected class="astro-jcjov46q">v6 (preview)</option><option value="/docs/v5/" class="astro-jcjov46q">v5 (latest)</option><option value="/docs/versions/" class="astro-jcjov46q">All versions…</option></select></label><starlight-theme-select><label style="--sl-select-width: 6.25em" class="astro-rnplo6lo"><span class="sr-only astro-rnplo6lo">Select theme</span><svg aria-hidden="true" class="icon label-icon astro-rnplo6lo astro-2cgcvthz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg><select autocomplete="off" class="astro-rnplo6lo"><option value="dark" class="astro-rnplo6lo">Dark</option><option value="light" class="astro-rnplo6lo">Light</option><option value="auto" selected class="astro-rnplo6lo">Auto</option></select><svg aria-hidden="true" class="icon caret astro-rnplo6lo astro-2cgcvthz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>
 	StarlightThemeProvider.updatePickers();
-</script></div></div></div></sl-sidebar-pane></nav><div class="main-frame astro-uzeb4pnx"><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="lg:sl-flex astro-6sghtrv3"><aside class="right-sidebar-container print:hidden astro-6sghtrv3"><div class="right-sidebar astro-6sghtrv3"><div class="lg:sl-hidden astro-hl3d5cpk"><mobile-starlight-toc data-min-h="2" data-max-h="3" class="astro-hnhseaq2"><nav aria-labelledby="starlight__on-this-page--mobile" class="astro-hnhseaq2"><details id="starlight__mobile-toc" class="astro-hnhseaq2"><summary id="starlight__on-this-page--mobile" class="sl-flex astro-hnhseaq2"><span class="toggle sl-flex astro-hnhseaq2">On this page<svg aria-hidden="true" class="caret astro-hnhseaq2 astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></span><span class="display-current astro-hnhseaq2"></span></summary><div class="dropdown astro-hnhseaq2"><ul class="isMobile astro-kgs7m72k" style="--depth: 0;"><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#_top" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">Overview</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#a-picture-in-parts" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">A picture in parts</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#a-picture-in-pymols-vmds-or-chimeraxs-commands" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">A picture in PyMOL’s, VMD’s or ChimeraX’s commands</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#a-scene-in-the-page" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">A scene in the page</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#the-canvas-alone" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">The canvas alone</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#the-viewer-in-a-page" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">The viewer in a page</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#the-sidebar" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">The sidebar</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#fewer-tabs-one-of-your-own" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">Fewer tabs, one of your own</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#parts-of-your-own" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">Parts of your own</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#a-panel-of-the-viewer" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">A panel of the viewer</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#what-is-in-the-picture" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">What is in the picture</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#picking-residues" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">Picking residues</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#one-control" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">One control</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#your-own-panel" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">Your own panel</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#your-own-look" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">Your own look</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#more" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">More</span></a></li></ul></div></details></nav></mobile-starlight-toc><script type="module" src="/docs/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js"></script></div><div class="right-sidebar-panel sl-hidden lg:sl-block astro-hl3d5cpk"><div class="sl-container astro-hl3d5cpk"><starlight-toc data-min-h="2" data-max-h="3"><nav aria-labelledby="starlight__on-this-page"><h2 id="starlight__on-this-page">On this page</h2><ul class="astro-kgs7m72k" style="--depth: 0;"><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#_top" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">Overview</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#a-picture-in-parts" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">A picture in parts</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#a-picture-in-pymols-vmds-or-chimeraxs-commands" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">A picture in PyMOL’s, VMD’s or ChimeraX’s commands</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#a-scene-in-the-page" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">A scene in the page</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#the-canvas-alone" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">The canvas alone</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#the-viewer-in-a-page" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">The viewer in a page</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#the-sidebar" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">The sidebar</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#fewer-tabs-one-of-your-own" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">Fewer tabs, one of your own</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#parts-of-your-own" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">Parts of your own</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#a-panel-of-the-viewer" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">A panel of the viewer</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#what-is-in-the-picture" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">What is in the picture</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#picking-residues" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">Picking residues</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#one-control" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">One control</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#your-own-panel" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">Your own panel</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#your-own-look" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">Your own look</span></a></li><li style="--depth: 0;" class="astro-kgs7m72k"><a href="#more" style="--depth: 0;" class="astro-kgs7m72k"><span style="--depth: 0;" class="astro-kgs7m72k">More</span></a></li></ul></nav></starlight-toc><script type="module" src="/docs/_astro/TableOfContents.astro_astro_type_script_index_0_lang.BpJaGz7G.js"></script></div></div></div></aside><div class="main-pane astro-6sghtrv3"><main data-pagefind-body class="astro-4cy6guw3" lang="en" dir="ltr"><div class="sl-banner astro-jn2z4vip" data-pagefind-ignore>This is the <strong>v6</strong> documentation, still in development. <a href="/docs/v5/">Switch to the v5 documentation</a>.</div><div class="content-panel astro-qnbnx34y"><div class="sl-container astro-qnbnx34y"><h1 id="_top" class="astro-uoquowvl">Embedding Struct*</h1></div></div><div class="content-panel astro-qnbnx34y"><div class="sl-container astro-qnbnx34y"><div class="sl-markdown-content"><p>The code on this page is the source of small projects in the repository’s
+</script></div></div></div></sl-sidebar-pane></nav><div class="main-frame astro-ho7qx2l5"><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="lg:sl-flex astro-gg65jbib"><aside class="right-sidebar-container print:hidden astro-gg65jbib"><div class="right-sidebar astro-gg65jbib"><div class="lg:sl-hidden astro-st4ey2vs"><mobile-starlight-toc data-min-h="2" data-max-h="3" class="astro-3qqorfdh"><nav aria-labelledby="starlight__on-this-page--mobile" class="astro-3qqorfdh"><details id="starlight__mobile-toc" class="astro-3qqorfdh"><summary id="starlight__on-this-page--mobile" class="sl-flex astro-3qqorfdh"><span class="toggle sl-flex astro-3qqorfdh">On this page<svg aria-hidden="true" class="caret astro-3qqorfdh astro-2cgcvthz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></span><span class="display-current astro-3qqorfdh"></span></summary><div class="dropdown astro-3qqorfdh"><ul class="isMobile astro-xawzxjql" style="--depth: 0;"><li style="--depth: 0;" class="astro-xawzxjql"><a href="#_top" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">Overview</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#a-picture-in-parts" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">A picture in parts</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#a-picture-in-pymols-vmds-or-chimeraxs-commands" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">A picture in PyMOL’s, VMD’s or ChimeraX’s commands</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#a-scene-in-the-page" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">A scene in the page</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#the-canvas-alone" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">The canvas alone</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#the-viewer-in-a-page" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">The viewer in a page</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#the-sidebar" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">The sidebar</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#fewer-tabs-one-of-your-own" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">Fewer tabs, one of your own</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#parts-of-your-own" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">Parts of your own</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#a-panel-of-the-viewer" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">A panel of the viewer</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#what-is-in-the-picture" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">What is in the picture</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#picking-residues" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">Picking residues</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#one-control" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">One control</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#your-own-panel" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">Your own panel</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#your-own-look" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">Your own look</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#more" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">More</span></a></li></ul></div></details></nav></mobile-starlight-toc><script type="module" src="/docs/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js"></script></div><div class="right-sidebar-panel sl-hidden lg:sl-block astro-st4ey2vs"><div class="sl-container astro-st4ey2vs"><starlight-toc data-min-h="2" data-max-h="3"><nav aria-labelledby="starlight__on-this-page"><h2 id="starlight__on-this-page">On this page</h2><ul class="astro-xawzxjql" style="--depth: 0;"><li style="--depth: 0;" class="astro-xawzxjql"><a href="#_top" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">Overview</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#a-picture-in-parts" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">A picture in parts</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#a-picture-in-pymols-vmds-or-chimeraxs-commands" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">A picture in PyMOL’s, VMD’s or ChimeraX’s commands</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#a-scene-in-the-page" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">A scene in the page</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#the-canvas-alone" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">The canvas alone</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#the-viewer-in-a-page" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">The viewer in a page</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#the-sidebar" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">The sidebar</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#fewer-tabs-one-of-your-own" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">Fewer tabs, one of your own</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#parts-of-your-own" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">Parts of your own</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#a-panel-of-the-viewer" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">A panel of the viewer</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#what-is-in-the-picture" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">What is in the picture</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#picking-residues" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">Picking residues</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#one-control" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">One control</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#your-own-panel" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">Your own panel</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#your-own-look" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">Your own look</span></a></li><li style="--depth: 0;" class="astro-xawzxjql"><a href="#more" style="--depth: 0;" class="astro-xawzxjql"><span style="--depth: 0;" class="astro-xawzxjql">More</span></a></li></ul></nav></starlight-toc><script type="module" src="/docs/_astro/TableOfContents.astro_astro_type_script_index_0_lang.BpJaGz7G.js"></script></div></div></div></aside><div class="main-pane astro-gg65jbib"><main data-pagefind-body class="astro-fl37pksw" lang="en" dir="ltr"><div class="sl-banner astro-ok5bseb3" data-pagefind-ignore>This is the <strong>v6</strong> documentation, still in development. <a href="/docs/v5/">Switch to the v5 documentation</a>.</div><div class="content-panel astro-kxkviym5"><div class="sl-container astro-kxkviym5"><h1 id="_top" class="astro-ckrrcs5l">Embedding Struct*</h1></div></div><div class="content-panel astro-kxkviym5"><div class="sl-container astro-kxkviym5"><div class="sl-markdown-content"><p>The code on this page is the source of small projects in the repository’s
 <a href="https://github.com/molstar/molstar/tree/master/examples"><code dir="auto">examples/</code></a>, which are built and tested. Each runs in the
 <a href="https://molstar.org/ui-storybook/">UI Storybook</a>, under <strong>Struct* › Embedding</strong>.</p>
 <div class="expressive-code"><link rel="stylesheet" href="/docs/_astro/ec.w36nc.css"><script type="module" src="/docs/_astro/ec.0vx5m.js"></script><figure class="frame is-terminal not-content"><figcaption class="header"><span class="title"></span><span class="sr-only">Terminal window</span></figcaption><pre data-language="sh"><code><div class="ec-line"><div class="code"><span style="--0:#82AAFF;--1:#3B61B0">npm</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">install</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">@molstar/struct-viewer@dev</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="npm install @molstar/struct-viewer@dev"><div></div></button></div></figure></div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>You want</th><th>Section</th></tr></thead><tbody><tr><td>a picture said in a few words, in your own page</td><td><a href="#a-picture-in-parts">A picture in parts</a></td></tr><tr><td>a scene you describe, updated with your page</td><td><a href="#a-scene-in-the-page">A scene in the page</a></td></tr><tr><td>a structure in the page, no UI</td><td><a href="#the-canvas-alone">The canvas alone</a></td></tr><tr><td>the whole viewer</td><td><a href="#the-viewer-in-a-page">The viewer in a page</a></td></tr><tr><td>to say what the sidebar shows</td><td><a href="#the-sidebar">The sidebar</a></td></tr><tr><td>the viewer, less of it</td><td><a href="#fewer-tabs-one-of-your-own">Fewer tabs, one of your own</a></td></tr><tr><td>a menu row, a panel’s block, the empty mark yours</td><td><a href="#parts-of-your-own">Parts of your own</a></td></tr><tr><td>one panel of the viewer in your page</td><td><a href="#a-panel-of-the-viewer">A panel of the viewer</a></td></tr><tr><td>what is in the picture, for your readers to change</td><td><a href="#what-is-in-the-picture">What is in the picture</a></td></tr><tr><td>your readers to pick residues</td><td><a href="#picking-residues">Picking residues</a></td></tr><tr><td>just a slider, just a color</td><td><a href="#one-control">One control</a></td></tr><tr><td>your own panel beside the canvas</td><td><a href="#your-own-panel">Your own panel</a></td></tr><tr><td>the viewer in your colors</td><td><a href="#your-own-look">Your own look</a></td></tr><tr><td>words of your own in its selections and commands</td><td><a href="/docs/v6/selections/adding-words/">Adding words</a></td></tr><tr><td>the viewer without a script</td><td><a href="/docs/v6/viewers/struct/#embedding-struct">the custom element</a></td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>You want</th>
+<th>Section</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a picture said in a few words, in your own page</td>
+<td><a href="#a-picture-in-parts">A picture in parts</a></td>
+</tr>
+<tr>
+<td>a scene you describe, updated with your page</td>
+<td><a href="#a-scene-in-the-page">A scene in the page</a></td>
+</tr>
+<tr>
+<td>a structure in the page, no UI</td>
+<td><a href="#the-canvas-alone">The canvas alone</a></td>
+</tr>
+<tr>
+<td>the whole viewer</td>
+<td><a href="#the-viewer-in-a-page">The viewer in a page</a></td>
+</tr>
+<tr>
+<td>to say what the sidebar shows</td>
+<td><a href="#the-sidebar">The sidebar</a></td>
+</tr>
+<tr>
+<td>the viewer, less of it</td>
+<td><a href="#fewer-tabs-one-of-your-own">Fewer tabs, one of your own</a></td>
+</tr>
+<tr>
+<td>a menu row, a panel’s block, the empty mark yours</td>
+<td><a href="#parts-of-your-own">Parts of your own</a></td>
+</tr>
+<tr>
+<td>one panel of the viewer in your page</td>
+<td><a href="#a-panel-of-the-viewer">A panel of the viewer</a></td>
+</tr>
+<tr>
+<td>what is in the picture, for your readers to change</td>
+<td><a href="#what-is-in-the-picture">What is in the picture</a></td>
+</tr>
+<tr>
+<td>your readers to pick residues</td>
+<td><a href="#picking-residues">Picking residues</a></td>
+</tr>
+<tr>
+<td>just a slider, just a color</td>
+<td><a href="#one-control">One control</a></td>
+</tr>
+<tr>
+<td>your own panel beside the canvas</td>
+<td><a href="#your-own-panel">Your own panel</a></td>
+</tr>
+<tr>
+<td>the viewer in your colors</td>
+<td><a href="#your-own-look">Your own look</a></td>
+</tr>
+<tr>
+<td>words of your own in its selections and commands</td>
+<td><a href="/docs/v6/selections/adding-words/">Adding words</a></td>
+</tr>
+<tr>
+<td>the viewer without a script</td>
+<td><a href="/docs/v6/viewers/struct/#embedding-struct">the custom element</a></td>
+</tr>
+</tbody>
+</table>
 <p><strong>The element needs a height.</strong> The canvas and the viewer fill the element they are given. One with no height draws
 nothing, and the console names it.</p>
 <p><strong>Files.</strong> <code dir="auto">file</code> in the examples is an address: a relative one is read from your page’s own server (<code dir="auto">'./model.cif'</code>),
@@ -281,48 +281,48 @@ viewer never takes the focus from your page as it starts, and hears no key until
 on <strong>Scene</strong>; with nothing to load, on <strong>Home</strong>. <code dir="auto">view</code> names another tab, one of yours too:</p>
 <div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="ts"><code><div class="ec-line"><div class="code"><span style="--0:#C792EA;--1:#8844AE">const </span><span style="--0:#82AAFF;--1:#3B61B0">viewer</span><span style="--0:#C792EA;--1:#8844AE"> = await </span><span style="--0:#82AAFF;--1:#3B61B0">createStructViewerHost</span><span style="--0:#D6DEEB;--1:#403F53">(</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">viewer</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#C792EA;--1:#8844AE">, {</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#C792EA;--1:#8844AE">  </span></span><span style="--0:#C792EA;--1:#8844AE">options: { view: </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">selection</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#C792EA;--1:#8844AE">, panelWidth: </span><span style="--0:#F78C6C;--1:#AA0982">320</span><span style="--0:#C792EA;--1:#8844AE"> },</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#C792EA;--1:#8844AE">  </span></span><span style="--0:#C792EA;--1:#8844AE">loads:</span><span style="--0:#D6DEEB;--1:#403F53"> [{ kind: </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">url</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53">, url: </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">./model.cif</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53"> }]</span><span style="--0:#C792EA;--1:#8844AE">,</span></div></div><div class="ec-line"><div class="code"><span style="--0:#C792EA;--1:#8844AE">}</span><span style="--0:#D6DEEB;--1:#403F53">);</span></div></div><div class="ec-line"><div class="code">
 </div></div><div class="ec-line"><div class="code"><span style="--0:#C792EA;--1:#8844AE">await</span><span style="--0:#D6DEEB;--1:#403F53"> viewer</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">show</span><span style="--0:#D6DEEB;--1:#403F53">(</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">selection</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53">, { section: </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">color</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53"> }); </span><span style="--0:#919F9F;--1:#5D6376">// now show this</span></div></div><div class="ec-line"><div class="code"><span style="--0:#C792EA;--1:#8844AE">await</span><span style="--0:#D6DEEB;--1:#403F53"> viewer</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">setPanel</span><span style="--0:#D6DEEB;--1:#403F53">({ panel: </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">collapsed</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53"> }); </span><span style="--0:#919F9F;--1:#5D6376">// or 'full', 'hidden'</span></div></div><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">viewer</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#FAF39F;--1:#111111">shown</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">subscribe</span><span style="--0:#D6DEEB;--1:#403F53">(</span><span style="--0:#D9F5DD;--1:#111111">(</span><span style="--0:#D7DBE0;--1:#403F53">tab</span><span style="--0:#D9F5DD;--1:#111111">)</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#C792EA;--1:#8844AE">=></span><span style="--0:#D6DEEB;--1:#403F53"> console</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">log</span><span style="--0:#D6DEEB;--1:#403F53">(tab)); </span><span style="--0:#919F9F;--1:#5D6376">// the tab on screen, undefined while closed</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="const viewer = await createStructViewerHost(&#x27;viewer&#x27;, {  options: { view: &#x27;selection&#x27;, panelWidth: 320 },  loads: [{ kind: &#x27;url&#x27;, url: &#x27;./model.cif&#x27; }],});await viewer.show(&#x27;selection&#x27;, { section: &#x27;color&#x27; }); // now show thisawait viewer.setPanel({ panel: &#x27;collapsed&#x27; }); // or &#x27;full&#x27;, &#x27;hidden&#x27;viewer.shown.subscribe((tab) => console.log(tab)); // the tab on screen, undefined while closed"><div></div></button></div></figure></div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>You want</th><th>Use</th></tr></thead><tbody><tr><td>the tab open at start</td><td><code dir="auto">options.view</code></td></tr><tr><td>to open a tab, or a section in it, later</td><td><code dir="auto">show(view, { section })</code></td></tr><tr><td>the panel open, only its tabs, or nothing</td><td><code dir="auto">options.panel</code>; later <code dir="auto">setPanel({ panel })</code>: <code dir="auto">'full'</code>, <code dir="auto">'collapsed'</code>, <code dir="auto">'hidden'</code></td></tr><tr><td>its width</td><td><code dir="auto">options.panelWidth</code>; later <code dir="auto">setPanel({ width: 320 })</code>, 180 to 1200; a closed panel stays closed</td></tr><tr><td>to know which tab is open</td><td><code dir="auto">shown</code></td></tr><tr><td>which tabs there are</td><td><code dir="auto">viewerSpec.overrides</code>: <code dir="auto">{ 'core.tab.home': null }</code></td></tr><tr><td>their order</td><td><code dir="auto">viewerSpec.tabs</code>, or <code dir="auto">before</code> and <code dir="auto">after</code> on a tab you add</td></tr><tr><td>a tab only while something holds</td><td><code dir="auto">when</code> of a tab: <code dir="auto">true</code>, <code dir="auto">false</code>, a state, or a function of <code dir="auto">{ plugin }</code> that gives one</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>You want</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the tab open at start</td>
+<td><code dir="auto">options.view</code></td>
+</tr>
+<tr>
+<td>to open a tab, or a section in it, later</td>
+<td><code dir="auto">show(view, { section })</code></td>
+</tr>
+<tr>
+<td>the panel open, only its tabs, or nothing</td>
+<td><code dir="auto">options.panel</code>; later <code dir="auto">setPanel({ panel })</code>: <code dir="auto">'full'</code>, <code dir="auto">'collapsed'</code>, <code dir="auto">'hidden'</code></td>
+</tr>
+<tr>
+<td>its width</td>
+<td><code dir="auto">options.panelWidth</code>; later <code dir="auto">setPanel({ width: 320 })</code>, 180 to 1200; a closed panel stays closed</td>
+</tr>
+<tr>
+<td>to know which tab is open</td>
+<td><code dir="auto">shown</code></td>
+</tr>
+<tr>
+<td>which tabs there are</td>
+<td><code dir="auto">viewerSpec.overrides</code>: <code dir="auto">{ 'core.tab.home': null }</code></td>
+</tr>
+<tr>
+<td>their order</td>
+<td><code dir="auto">viewerSpec.tabs</code>, or <code dir="auto">before</code> and <code dir="auto">after</code> on a tab you add</td>
+</tr>
+<tr>
+<td>a tab only while something holds</td>
+<td><code dir="auto">when</code> of a tab: <code dir="auto">true</code>, <code dir="auto">false</code>, a state, or a function of <code dir="auto">{ plugin }</code> that gives one</td>
+</tr>
+</tbody>
+</table>
 <p>A tab is named by its id or the last word of it: <code dir="auto">home</code>, <code dir="auto">scene</code>, <code dir="auto">selection</code>, <code dir="auto">snapshots</code>, <code dir="auto">export</code>, <code dir="auto">history</code>,
 <code dir="auto">settings</code>, <code dir="auto">help</code>. <code dir="auto">animation</code> opens what plays, in Scene’s lower half.
 <code dir="auto">&#x3C;struct-viewer view="selection" panel-width="320"></code> says the same, and follows both attributes as they change.</p>
@@ -339,42 +339,42 @@ away; <code dir="auto">plugin</code> of its second argument is the plugin. This 
 <p>The same <code dir="auto">overrides</code> reach what is smaller than a tab: <code dir="auto">null</code> leaves it out, an object changes it.</p>
 <div class="expressive-code"><figure class="frame has-title not-content"><figcaption class="header"><span class="title">embed.ts</span></figcaption><pre data-language="ts"><code><div class="ec-line"><div class="code"><span style="--0:#C792EA;--1:#8844AE">import</span><span style="--0:#D6DEEB;--1:#403F53"> { createStructViewerHost } </span><span style="--0:#C792EA;--1:#8844AE">from</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">@molstar/struct-viewer/host</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53">;</span></div></div><div class="ec-line"><div class="code">
 </div></div><div class="ec-line"><div class="code"><span style="--0:#919F9F;--1:#5F636F">/** The viewer with three of its pieces the page's own: a menu's row, the inspector's controls, the empty canvas's mark. */</span></div></div><div class="ec-line"><div class="code"><span style="--0:#C792EA;--1:#8844AE">export</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#C792EA;--1:#8844AE">async</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#C792EA;--1:#8844AE">function</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#82AAFF;--1:#3B61B0">embed</span><span style="--0:#D9F5DD;--1:#111111">(</span><span style="--0:#D7DBE0;--1:#403F53">target</span><span style="--0:#7FDBCA;--1:#096E72">:</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#C5E478;--1:#3B61B0">string</span><span style="--1:#403F53"><span style="--0:#D6DEEB">, </span><span style="--0:#D7DBE0">file</span></span><span style="--0:#7FDBCA;--1:#096E72">:</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#C5E478;--1:#3B61B0">string</span><span style="--1:#403F53"><span style="--0:#D6DEEB">, </span><span style="--0:#D7DBE0">notes</span></span><span style="--0:#7FDBCA;--1:#096E72">:</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--1:#111111"><span style="--0:#FFCB8B">HTMLInputElement</span><span style="--0:#D9F5DD">)</span></span><span style="--0:#D6DEEB;--1:#403F53"> {</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#C792EA;--1:#8844AE">return</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#82AAFF;--1:#3B61B0">createStructViewerHost</span><span style="--0:#D6DEEB;--1:#403F53">(target</span><span style="--0:#889FB2;--1:#4D667B">,</span><span style="--0:#D6DEEB;--1:#403F53"> {</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">    </span></span><span style="--0:#D6DEEB;--1:#403F53">viewerSpec: {</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">      </span></span><span style="--0:#D6DEEB;--1:#403F53">overrides: {</span></div></div><div class="ec-line"><div class="code"><span class="indent">        </span><span style="--0:#919F9F;--1:#5D6376">// "Copy address" of an atom's menu: another label, another press</span></div></div><div class="ec-line"><div class="code"><span class="indent">        </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">core.atom.copy</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53">: {</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">          </span></span><span style="--0:#D6DEEB;--1:#403F53">label: </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">Add to my notes</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#889FB2;--1:#4D667B">,</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">          </span></span><span style="--0:#D6DEEB;--1:#403F53">icon: </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">pencil</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#889FB2;--1:#4D667B">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">          </span><span style="--0:#82AAFF;--1:#3B61B0">run</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#D9F5DD;--1:#111111">(</span><span style="--1:#403F53"><span style="--0:#D6DEEB">{ </span><span style="--0:#D7DBE0">plugin</span></span><span style="--0:#889FB2;--1:#4D667B">,</span><span style="--1:#403F53"><span style="--0:#D6DEEB"> </span><span style="--0:#D7DBE0">target</span><span style="--0:#D6DEEB"> }</span></span><span style="--0:#D9F5DD;--1:#111111">)</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#C792EA;--1:#8844AE">=></span><span style="--0:#D6DEEB;--1:#403F53"> {</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">            </span></span><span style="--0:#D6DEEB;--1:#403F53">notes</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#7FDBCA;--1:#096E72">value</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#C792EA;--1:#8844AE">+=</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#D6DEEB;--1:#403F53">`</span><span style="--0:#E2817F;--1:#B23834">${</span><span style="--0:#D6DEEB;--1:#403F53">plugin</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#FAF39F;--1:#111111">targets</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">nameOf</span><span style="--0:#D6DEEB;--1:#403F53">(target</span><span style="--0:#C792EA;--1:#8844AE">!</span><span style="--0:#D6DEEB;--1:#403F53">)</span><span style="--0:#E2817F;--1:#B23834">}</span><span style="--0:#ECC48D;--1:#3B61B0"> </span><span style="--0:#D6DEEB;--1:#403F53">`</span><span style="--0:#D6DEEB;--1:#403F53">;</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">          </span></span><span style="--0:#D6DEEB;--1:#403F53">}</span><span style="--0:#889FB2;--1:#4D667B">,</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">        </span></span><span style="--0:#D6DEEB;--1:#403F53">}</span><span style="--0:#889FB2;--1:#4D667B">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">        </span><span style="--0:#919F9F;--1:#5D6376">// what the inspector of a representation holds: one slider, for the whole form</span></div></div><div class="ec-line"><div class="code"><span class="indent">        </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">core.inspector.form</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53">: {</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">          </span></span><span style="--0:#D6DEEB;--1:#403F53">kinds: [</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">representation</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53">]</span><span style="--0:#889FB2;--1:#4D667B">,</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">          </span></span><span style="--0:#D6DEEB;--1:#403F53">view: {</span></div></div><div class="ec-line"><div class="code"><span class="indent">            </span><span style="--0:#82AAFF;--1:#3B61B0">mount</span><span style="--0:#D9F5DD;--1:#111111">(</span><span style="--1:#403F53"><span style="--0:#D7DBE0">element</span><span style="--0:#D6DEEB">, { </span><span style="--0:#D7DBE0">model</span><span style="--0:#D6DEEB"> }</span></span><span style="--0:#D9F5DD;--1:#111111">)</span><span style="--0:#D6DEEB;--1:#403F53"> {</span></div></div><div class="ec-line"><div class="code"><span class="indent">              </span><span style="--0:#82AAFF;--1:#3B61B0">const</span><span style="--0:#C792EA;--1:#8844AE"> </span><span style="--0:#82AAFF;--1:#3B61B0">slider</span><span style="--0:#C792EA;--1:#8844AE"> = </span><span style="--0:#D6DEEB;--1:#403F53">Object</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">assign</span><span style="--0:#D6DEEB;--1:#403F53">(document</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">createElement</span><span style="--0:#D6DEEB;--1:#403F53">(</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">input</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53">)</span><span style="--0:#889FB2;--1:#4D667B">,</span><span style="--0:#C792EA;--1:#8844AE"> { type: </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">range</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#889FB2;--1:#4D667B">,</span><span style="--0:#C792EA;--1:#8844AE"> max: </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">100</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#C792EA;--1:#8844AE"> }</span><span style="--0:#D6DEEB;--1:#403F53">);</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">              </span></span><span style="--0:#D6DEEB;--1:#403F53">slider</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">onchange</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#C792EA;--1:#8844AE">=</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#D9F5DD;--1:#111111">()</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#C792EA;--1:#8844AE">=></span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#7FDBCA;--1:#096E72">void</span><span style="--0:#D6DEEB;--1:#403F53"> model</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">edit</span><span style="--0:#D6DEEB;--1:#403F53">(</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">type.params.alpha</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#889FB2;--1:#4D667B">,</span><span style="--0:#D6DEEB;--1:#403F53"> slider</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#7FDBCA;--1:#096E72">valueAsNumber</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#C792EA;--1:#8844AE">/</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#F78C6C;--1:#AA0982">100</span><span style="--0:#D6DEEB;--1:#403F53">);</span></div></div><div class="ec-line"><div class="code"><span class="indent">              </span><span style="--0:#82AAFF;--1:#3B61B0">const</span><span style="--0:#C792EA;--1:#8844AE"> </span><span style="--0:#82AAFF;--1:#3B61B0">values</span><span style="--0:#C792EA;--1:#8844AE"> = </span><span style="--0:#D6DEEB;--1:#403F53">model</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#FAF39F;--1:#111111">values</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">subscribe</span><span style="--0:#D6DEEB;--1:#403F53">(</span><span style="--0:#D9F5DD;--1:#111111">(</span><span style="--0:#D7DBE0;--1:#403F53">v</span><span style="--0:#D9F5DD;--1:#111111">)</span><span style="--0:#C792EA;--1:#8844AE"> => {</span></div></div><div class="ec-line"><div class="code"><span class="indent">                </span><span style="--0:#82AAFF;--1:#3B61B0">const</span><span style="--0:#C792EA;--1:#8844AE"> </span><span style="--0:#82AAFF;--1:#3B61B0">type</span><span style="--0:#C792EA;--1:#8844AE"> = </span><span style="--0:#D6DEEB;--1:#403F53">v</span><span style="--0:#C792EA;--1:#8844AE">?.</span><span style="--0:#7FDBCA;--1:#096E72">type</span><span style="--0:#C792EA;--1:#8844AE"> as { </span><span style="--0:#D6DEEB;--1:#403F53">params</span><span style="--0:#7FDBCA;--1:#096E72">:</span><span style="--0:#C792EA;--1:#8844AE"> { </span><span style="--0:#D6DEEB;--1:#403F53">alpha</span><span style="--0:#7FDBCA;--1:#096E72">:</span><span style="--0:#C792EA;--1:#8844AE"> </span><span style="--0:#C5E478;--1:#3B61B0">number</span><span style="--0:#C792EA;--1:#8844AE"> } } </span><span style="--0:#7FDBCA;--1:#096E72">|</span><span style="--0:#C792EA;--1:#8844AE"> </span><span style="--0:#C5E478;--1:#3B61B0">undefined</span><span style="--0:#C792EA;--1:#8844AE">;</span></div></div><div class="ec-line"><div class="code"><span class="indent">                </span><span style="--0:#D6DEEB;--1:#403F53">slider</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#7FDBCA;--1:#096E72">valueAsNumber</span><span style="--0:#C792EA;--1:#8844AE"> = </span><span style="--0:#D6DEEB;--1:#403F53">(type</span><span style="--0:#C792EA;--1:#8844AE">?.</span><span style="--0:#FAF39F;--1:#111111">params</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#7FDBCA;--1:#096E72">alpha</span><span style="--0:#C792EA;--1:#8844AE"> ?? </span><span style="--0:#F78C6C;--1:#AA0982">1</span><span style="--0:#D6DEEB;--1:#403F53">)</span><span style="--0:#C792EA;--1:#8844AE"> * </span><span style="--0:#F78C6C;--1:#AA0982">100</span><span style="--0:#C792EA;--1:#8844AE">;</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#C792EA;--1:#8844AE">              </span></span><span style="--0:#C792EA;--1:#8844AE">}</span><span style="--0:#D6DEEB;--1:#403F53">);</span></div></div><div class="ec-line"><div class="code"><span class="indent">              </span><span style="--0:#82AAFF;--1:#3B61B0">const</span><span style="--0:#C792EA;--1:#8844AE"> </span><span style="--0:#82AAFF;--1:#3B61B0">label</span><span style="--0:#C792EA;--1:#8844AE"> = </span><span style="--0:#D6DEEB;--1:#403F53">document</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">createElement</span><span style="--0:#D6DEEB;--1:#403F53">(</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">label</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53">);</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">              </span></span><span style="--0:#D6DEEB;--1:#403F53">label</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">append</span><span style="--0:#D6DEEB;--1:#403F53">(</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">Opacity </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#889FB2;--1:#4D667B">,</span><span style="--0:#D6DEEB;--1:#403F53"> slider);</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">              </span></span><span style="--0:#D6DEEB;--1:#403F53">element</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">append</span><span style="--0:#D6DEEB;--1:#403F53">(label);</span></div></div><div class="ec-line"><div class="code"><span class="indent">              </span><span style="--0:#C792EA;--1:#8844AE">return</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#D9F5DD;--1:#111111">()</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#C792EA;--1:#8844AE">=></span><span style="--0:#D6DEEB;--1:#403F53"> values</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">unsubscribe</span><span style="--0:#D6DEEB;--1:#403F53">();</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">            </span></span><span style="--0:#D6DEEB;--1:#403F53">}</span><span style="--0:#889FB2;--1:#4D667B">,</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">          </span></span><span style="--0:#D6DEEB;--1:#403F53">}</span><span style="--0:#889FB2;--1:#4D667B">,</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">        </span></span><span style="--0:#D6DEEB;--1:#403F53">}</span><span style="--0:#889FB2;--1:#4D667B">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">        </span><span style="--0:#919F9F;--1:#5D6376">// the mark of the empty canvas: a button that opens the page's own file</span></div></div><div class="ec-line"><div class="code"><span class="indent">        </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">core.frame.empty-mark</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53">: {</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">          </span></span><span style="--0:#D6DEEB;--1:#403F53">view: {</span></div></div><div class="ec-line"><div class="code"><span class="indent">            </span><span style="--0:#82AAFF;--1:#3B61B0">mount</span><span style="--0:#D9F5DD;--1:#111111">(</span><span style="--1:#403F53"><span style="--0:#D7DBE0">element</span><span style="--0:#D6DEEB">, { </span><span style="--0:#D7DBE0">viewer</span><span style="--0:#D6DEEB"> }</span></span><span style="--0:#D9F5DD;--1:#111111">)</span><span style="--0:#D6DEEB;--1:#403F53"> {</span></div></div><div class="ec-line"><div class="code"><span class="indent">              </span><span style="--0:#82AAFF;--1:#3B61B0">const</span><span style="--0:#C792EA;--1:#8844AE"> </span><span style="--0:#82AAFF;--1:#3B61B0">open</span><span style="--0:#C792EA;--1:#8844AE"> = </span><span style="--0:#D6DEEB;--1:#403F53">Object</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">assign</span><span style="--0:#D6DEEB;--1:#403F53">(document</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">createElement</span><span style="--0:#D6DEEB;--1:#403F53">(</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">button</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53">)</span><span style="--0:#889FB2;--1:#4D667B">,</span><span style="--0:#C792EA;--1:#8844AE"> { textContent: </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">Open the club’s crystal</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#C792EA;--1:#8844AE"> }</span><span style="--0:#D6DEEB;--1:#403F53">);</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">              </span></span><span style="--0:#D6DEEB;--1:#403F53">open</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">onclick</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#C792EA;--1:#8844AE">=</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#D9F5DD;--1:#111111">()</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#C792EA;--1:#8844AE">=></span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#7FDBCA;--1:#096E72">void</span><span style="--0:#D6DEEB;--1:#403F53"> viewer</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">load</span><span style="--0:#D6DEEB;--1:#403F53">({ kind: </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">url</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#889FB2;--1:#4D667B">,</span><span style="--0:#D6DEEB;--1:#403F53"> url: file });</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">              </span></span><span style="--0:#D6DEEB;--1:#403F53">element</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">append</span><span style="--0:#D6DEEB;--1:#403F53">(open);</span></div></div><div class="ec-line"><div class="code"><span class="indent">              </span><span style="--0:#C792EA;--1:#8844AE">return</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#D9F5DD;--1:#111111">()</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#C792EA;--1:#8844AE">=></span><span style="--0:#D6DEEB;--1:#403F53"> open</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">remove</span><span style="--0:#D6DEEB;--1:#403F53">();</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">            </span></span><span style="--0:#D6DEEB;--1:#403F53">}</span><span style="--0:#889FB2;--1:#4D667B">,</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">          </span></span><span style="--0:#D6DEEB;--1:#403F53">}</span><span style="--0:#889FB2;--1:#4D667B">,</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">        </span></span><span style="--0:#D6DEEB;--1:#403F53">}</span><span style="--0:#889FB2;--1:#4D667B">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">        </span><span style="--0:#919F9F;--1:#5D6376">// left out: the structure cannot be removed, and the page opens the file</span></div></div><div class="ec-line"><div class="code"><span class="indent">        </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">core.node.remove</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#FF6A83;--1:#A24848">null</span><span style="--0:#889FB2;--1:#4D667B">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">        </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">core.tab.home</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#FF6A83;--1:#A24848">null</span><span style="--0:#889FB2;--1:#4D667B">,</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">      </span></span><span style="--0:#D6DEEB;--1:#403F53">}</span><span style="--0:#889FB2;--1:#4D667B">,</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">    </span></span><span style="--0:#D6DEEB;--1:#403F53">}</span><span style="--0:#889FB2;--1:#4D667B">,</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">  </span></span><span style="--0:#D6DEEB;--1:#403F53">});</span></div></div><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">}</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="import { createStructViewerHost } from &#x27;@molstar/struct-viewer/host&#x27;;/** The viewer with three of its pieces the page&#x27;s own: a menu&#x27;s row, the inspector&#x27;s controls, the empty canvas&#x27;s mark. */export async function embed(target: string, file: string, notes: HTMLInputElement) {  return createStructViewerHost(target, {    viewerSpec: {      overrides: {        // &#x22;Copy address&#x22; of an atom&#x27;s menu: another label, another press        &#x27;core.atom.copy&#x27;: {          label: &#x27;Add to my notes&#x27;,          icon: &#x27;pencil&#x27;,          run: ({ plugin, target }) => {            notes.value += &#x60;${plugin.targets.nameOf(target!)} &#x60;;          },        },        // what the inspector of a representation holds: one slider, for the whole form        &#x27;core.inspector.form&#x27;: {          kinds: [&#x27;representation&#x27;],          view: {            mount(element, { model }) {              const slider = Object.assign(document.createElement(&#x27;input&#x27;), { type: &#x27;range&#x27;, max: &#x27;100&#x27; });              slider.onchange = () => void model.edit(&#x27;type.params.alpha&#x27;, slider.valueAsNumber / 100);              const values = model.values.subscribe((v) => {                const type = v?.type as { params: { alpha: number } } | undefined;                slider.valueAsNumber = (type?.params.alpha ?? 1) * 100;              });              const label = document.createElement(&#x27;label&#x27;);              label.append(&#x27;Opacity &#x27;, slider);              element.append(label);              return () => values.unsubscribe();            },          },        },        // the mark of the empty canvas: a button that opens the page&#x27;s own file        &#x27;core.frame.empty-mark&#x27;: {          view: {            mount(element, { viewer }) {              const open = Object.assign(document.createElement(&#x27;button&#x27;), { textContent: &#x27;Open the club’s crystal&#x27; });              open.onclick = () => void viewer.load({ kind: &#x27;url&#x27;, url: file });              element.append(open);              return () => open.remove();            },          },        },        // left out: the structure cannot be removed, and the page opens the file        &#x27;core.node.remove&#x27;: null,        &#x27;core.tab.home&#x27;: null,      },    },  });}"><div></div></button></div></figure></div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Ids</th><th>What they are</th><th>What you can set</th></tr></thead><tbody><tr><td><code dir="auto">core.node.*</code>, <code dir="auto">core.focus.*</code>, <code dir="auto">core.density.*</code>, <code dir="auto">core.sequence.*</code>, <code dir="auto">core.scene.*</code>, <code dir="auto">core.place.*</code></td><td>the actions of Scene’s rows and of the inspector</td><td><code dir="auto">label</code>, <code dir="auto">icon</code>, <code dir="auto">when</code>, <code dir="auto">run</code>, <code dir="auto">common</code> (its order as a button; <code dir="auto">false</code>: only in menus)</td></tr><tr><td><code dir="auto">core.atom.*</code>, <code dir="auto">core.canvas.*</code>, <code dir="auto">core.selection.*</code></td><td>the actions of the canvas’s menus and the selection’s bar</td><td>the same</td></tr><tr><td><code dir="auto">core.frame.empty-mark</code>, <code dir="auto">hover-label</code>, <code dir="auto">status</code>, <code dir="auto">selection-bar</code>, <code dir="auto">playback</code>, <code dir="auto">legends</code>, <code dir="auto">hosts-prompt</code>, <code dir="auto">scale</code></td><td>the pieces over the canvas</td><td><code dir="auto">view</code>; its second argument has <code dir="auto">model</code>, what the piece shows</td></tr><tr><td><code dir="auto">core.selection-section.*</code>, <code dir="auto">core.export-section.*</code></td><td>the sections of Selection and Export</td><td><code dir="auto">order</code></td></tr><tr><td><code dir="auto">core.inspector.form</code></td><td>the controls of what is picked in Scene</td><td><code dir="auto">view</code>, and the <code dir="auto">kinds</code> of row it is for</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Ids</th>
+<th>What they are</th>
+<th>What you can set</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">core.node.*</code>, <code dir="auto">core.focus.*</code>, <code dir="auto">core.density.*</code>, <code dir="auto">core.sequence.*</code>, <code dir="auto">core.scene.*</code>, <code dir="auto">core.place.*</code></td>
+<td>the actions of Scene’s rows and of the inspector</td>
+<td><code dir="auto">label</code>, <code dir="auto">icon</code>, <code dir="auto">when</code>, <code dir="auto">run</code>, <code dir="auto">common</code> (its order as a button; <code dir="auto">false</code>: only in menus)</td>
+</tr>
+<tr>
+<td><code dir="auto">core.atom.*</code>, <code dir="auto">core.canvas.*</code>, <code dir="auto">core.selection.*</code></td>
+<td>the actions of the canvas’s menus and the selection’s bar</td>
+<td>the same</td>
+</tr>
+<tr>
+<td><code dir="auto">core.frame.empty-mark</code>, <code dir="auto">hover-label</code>, <code dir="auto">status</code>, <code dir="auto">selection-bar</code>, <code dir="auto">playback</code>, <code dir="auto">legends</code>, <code dir="auto">hosts-prompt</code>, <code dir="auto">scale</code></td>
+<td>the pieces over the canvas</td>
+<td><code dir="auto">view</code>; its second argument has <code dir="auto">model</code>, what the piece shows</td>
+</tr>
+<tr>
+<td><code dir="auto">core.selection-section.*</code>, <code dir="auto">core.export-section.*</code></td>
+<td>the sections of Selection and Export</td>
+<td><code dir="auto">order</code></td>
+</tr>
+<tr>
+<td><code dir="auto">core.inspector.form</code></td>
+<td>the controls of what is picked in Scene</td>
+<td><code dir="auto">view</code>, and the <code dir="auto">kinds</code> of row it is for</td>
+</tr>
+</tbody>
+</table>
 <p>An action changed once is changed everywhere it is offered. <code dir="auto">run</code> gets what the action is about: <code dir="auto">target</code> (the atoms),
 <code dir="auto">node</code> (the row), the <code dir="auto">plugin</code>, and <code dir="auto">run</code>, which runs a command as the person’s, so it can be undone. A view left out
 takes every button that led to it. <code dir="auto">core.frame.hosts-prompt</code> can only be replaced: a file that asks waits for its
@@ -398,56 +398,56 @@ element; with something else of yours in it, make the element a column: <code di
 <p>It is light or dark by the color your page paints behind it, and turns with it. A gradient or an image is no color:
 there, say <code dir="auto">theme</code>. The rest of your look is a few properties on the panel:</p>
 <div class="expressive-code"><figure class="frame has-title not-content"><figcaption class="header"><span class="title">look.css</span></figcaption><pre data-language="css"><code><div class="ec-line"><div class="code"><span style="--0:#919F9F;--1:#5F636F">/* The panel has no background, border or title: those are the page's. It is light or dark by the page behind it. */</span></div></div><div class="ec-line"><div class="code"><span style="--0:#FAD430;--1:#AA0982">#export</span><span style="--0:#C792EA;--1:#8844AE"> [</span><span style="--0:#C5E478;--1:#3B61B0">data-struct-viewer</span><span style="--0:#C792EA;--1:#8844AE">]</span><span style="--0:#D6DEEB;--1:#403F53"> {</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#C5E478;--1:#3B61B0">--msui-fg</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#C5E478;--1:#3B61B0">var</span><span style="--0:#D6DEEB;--1:#403F53">(</span><span style="--0:#C5E478;--1:#3B61B0">--ink</span><span style="--0:#D6DEEB;--1:#403F53">);</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#C5E478;--1:#3B61B0">--msui-accent</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#C5E478;--1:#3B61B0">var</span><span style="--0:#D6DEEB;--1:#403F53">(</span><span style="--0:#C5E478;--1:#3B61B0">--accent</span><span style="--0:#D6DEEB;--1:#403F53">);</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#C5E478;--1:#3B61B0">--msui-font-sans</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#C5E478;--1:#3B61B0">var</span><span style="--0:#D6DEEB;--1:#403F53">(</span><span style="--0:#C5E478;--1:#3B61B0">--font</span><span style="--0:#D6DEEB;--1:#403F53">);</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#919F9F;--1:#5F636F">/* its text on the page's text line */</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#C5E478;--1:#3B61B0">--msui-inset</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--1:#AA0982"><span style="--0:#F78C6C">20</span><span style="--0:#FFEB95">px</span></span><span style="--0:#D6DEEB;--1:#403F53">;</span></div></div><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">}</span></div></div><div class="ec-line"><div class="code"><span style="--0:#FAD430;--1:#AA0982">#export</span><span style="--0:#C792EA;--1:#8844AE"> </span><span style="--0:#C5E478;--1:#3B61B0">.copy</span><span style="--0:#D6DEEB;--1:#403F53"> {</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#80CBC4;--1:#096E72">margin-inline</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#C5E478;--1:#3B61B0">var</span><span style="--0:#D6DEEB;--1:#403F53">(</span><span style="--0:#C5E478;--1:#3B61B0">--msui-inner</span><span style="--0:#D6DEEB;--1:#403F53">);</span></div></div><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">}</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="/* The panel has no background, border or title: those are the page&#x27;s. It is light or dark by the page behind it. */#export [data-struct-viewer] {  --msui-fg: var(--ink);  --msui-accent: var(--accent);  --msui-font-sans: var(--font);  /* its text on the page&#x27;s text line */  --msui-inset: 20px;}#export .copy {  margin-inline: var(--msui-inner);}"><div></div></button></div></figure></div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>You want</th><th>Use</th></tr></thead><tbody><tr><td>a section open</td><td><code dir="auto">panel.show({ section: 'camera' })</code>: <code dir="auto">image</code>, <code dir="auto">camera</code>, <code dir="auto">session</code>, <code dir="auto">models</code>, or your own id; it answers <code dir="auto">{ ok }</code></td></tr><tr><td>its answers in a place of your own</td><td><code dir="auto">ui.mount('core.frame.status', 'line')</code>; without it they are at the foot of the panel</td></tr><tr><td>its answers in your own code</td><td><code dir="auto">ui.status</code>, a state: <code dir="auto">{ text, kind, origin, command, code }</code></td></tr><tr><td>a run of yours told in the panel</td><td><code dir="auto">plugin.commands.run(id, args, { origin: 'person' })</code>; without it only you get the answer</td></tr><tr><td>the image at one size</td><td><code dir="auto">export: { image: { size: { width: 180, height: 120, unit: 'mm', dpi: 300 }, autoCrop: false } }</code></td></tr><tr><td>your page’s undo, not the panel’s</td><td><code dir="auto">createStructUi(plugin, { keys: false })</code>: Ctrl+Z inside the panel is your page’s</td></tr><tr><td>one theme, whatever is behind</td><td><code dir="auto">theme: 'dark'</code>, later <code dir="auto">ui.setTheme('light')</code>; <code dir="auto">ui.setTheme(undefined)</code> reads the page again</td></tr><tr><td>a panel’s link to another view</td><td><code dir="auto">open: (view, { section }) => …</code>; without it such links are not drawn</td></tr><tr><td>a file’s question in your own dialog</td><td><code dir="auto">ui.question</code>, a state: <code dir="auto">{ summary, hosts, allow(), cancel() }</code></td></tr><tr><td>the panel gone</td><td><code dir="auto">panel.dispose()</code>; the plugin’s end takes it too</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>You want</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a section open</td>
+<td><code dir="auto">panel.show({ section: 'camera' })</code>: <code dir="auto">image</code>, <code dir="auto">camera</code>, <code dir="auto">session</code>, <code dir="auto">models</code>, or your own id; it answers <code dir="auto">{ ok }</code></td>
+</tr>
+<tr>
+<td>its answers in a place of your own</td>
+<td><code dir="auto">ui.mount('core.frame.status', 'line')</code>; without it they are at the foot of the panel</td>
+</tr>
+<tr>
+<td>its answers in your own code</td>
+<td><code dir="auto">ui.status</code>, a state: <code dir="auto">{ text, kind, origin, command, code }</code></td>
+</tr>
+<tr>
+<td>a run of yours told in the panel</td>
+<td><code dir="auto">plugin.commands.run(id, args, { origin: 'person' })</code>; without it only you get the answer</td>
+</tr>
+<tr>
+<td>the image at one size</td>
+<td><code dir="auto">export: { image: { size: { width: 180, height: 120, unit: 'mm', dpi: 300 }, autoCrop: false } }</code></td>
+</tr>
+<tr>
+<td>your page’s undo, not the panel’s</td>
+<td><code dir="auto">createStructUi(plugin, { keys: false })</code>: Ctrl+Z inside the panel is your page’s</td>
+</tr>
+<tr>
+<td>one theme, whatever is behind</td>
+<td><code dir="auto">theme: 'dark'</code>, later <code dir="auto">ui.setTheme('light')</code>; <code dir="auto">ui.setTheme(undefined)</code> reads the page again</td>
+</tr>
+<tr>
+<td>a panel’s link to another view</td>
+<td><code dir="auto">open: (view, { section }) => …</code>; without it such links are not drawn</td>
+</tr>
+<tr>
+<td>a file’s question in your own dialog</td>
+<td><code dir="auto">ui.question</code>, a state: <code dir="auto">{ summary, hosts, allow(), cancel() }</code></td>
+</tr>
+<tr>
+<td>the panel gone</td>
+<td><code dir="auto">panel.dispose()</code>; the plugin’s end takes it too</td>
+</tr>
+</tbody>
+</table>
 <p>A plugin has one <code dir="auto">ui</code>, which all its panels share. Where several components of an app know only the plugin (React),
 <code dir="auto">structUiOf(plugin) ?? createStructUi(plugin)</code> gives it to each; each disposes the panel it mounted, not the <code dir="auto">ui</code>.</p>
 <p>A file you open may ask before it reads from an unknown server. The question is at the foot of the panel; with no panel
@@ -462,52 +462,52 @@ entry: the rows are in the margin, what is picked opens beneath the figure, and 
 <p>Mount <code dir="auto">core.tab.scene</code> alone and both are in one element, one over the other. The two may be mounted and taken away in
 any order; what is picked stays. With no height of its own the element gives the rows and the inspector 420 px together,
 the rows alone as much as they need, up to that.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>You want</th><th>Use</th></tr></thead><tbody><tr><td>Preset and Styles</td><td><code dir="auto">LookMenu</code> in <code dir="auto">spec</code></td></tr><tr><td>Animation, the State tree</td><td><code dir="auto">Trajectory</code>, <code dir="auto">StateTree</code> in <code dir="auto">spec</code>; <code dir="auto">panel.show({ section: 'animation' })</code> or <code dir="auto">'state-tree'</code></td></tr><tr><td>a button gone</td><td><code dir="auto">overrides: { 'core.scene-toolbar.undo': null }</code>; <code dir="auto">.animation</code> and <code dir="auto">.state-tree</code> the same</td></tr><tr><td>a section of your own for what is picked</td><td><code dir="auto">add: [{ place: 'inspector-section', id, label, view }]</code></td></tr><tr><td>a row’s menu with one of yours</td><td><code dir="auto">add: [{ place: 'node-menu', … }]</code></td></tr><tr><td>to load a file later</td><td><code dir="auto">await plugin.commands.run('data.load-url', { url: './b.cif' })</code>: a row beside what is there</td></tr><tr><td>to load an entry later</td><td><code dir="auto">await plugin.commands.run('data.load-entry', { ids: ['1cbs'] })</code>; also <code dir="auto">source: 'afdb'</code></td></tr><tr><td>“Open a file” where nothing is loaded</td><td><code dir="auto">open: (view) => …</code>, told <code dir="auto">core.tab.home</code></td></tr><tr><td>to save what the reader made</td><td><code dir="auto">plugin.commands.run('session.save')</code>, its <code dir="auto">bytes</code>; <code dir="auto">session.open</code> with <code dir="auto">{ data }</code></td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>You want</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Preset and Styles</td>
+<td><code dir="auto">LookMenu</code> in <code dir="auto">spec</code></td>
+</tr>
+<tr>
+<td>Animation, the State tree</td>
+<td><code dir="auto">Trajectory</code>, <code dir="auto">StateTree</code> in <code dir="auto">spec</code>; <code dir="auto">panel.show({ section: 'animation' })</code> or <code dir="auto">'state-tree'</code></td>
+</tr>
+<tr>
+<td>a button gone</td>
+<td><code dir="auto">overrides: { 'core.scene-toolbar.undo': null }</code>; <code dir="auto">.animation</code> and <code dir="auto">.state-tree</code> the same</td>
+</tr>
+<tr>
+<td>a section of your own for what is picked</td>
+<td><code dir="auto">add: [{ place: 'inspector-section', id, label, view }]</code></td>
+</tr>
+<tr>
+<td>a row’s menu with one of yours</td>
+<td><code dir="auto">add: [{ place: 'node-menu', … }]</code></td>
+</tr>
+<tr>
+<td>to load a file later</td>
+<td><code dir="auto">await plugin.commands.run('data.load-url', { url: './b.cif' })</code>: a row beside what is there</td>
+</tr>
+<tr>
+<td>to load an entry later</td>
+<td><code dir="auto">await plugin.commands.run('data.load-entry', { ids: ['1cbs'] })</code>; also <code dir="auto">source: 'afdb'</code></td>
+</tr>
+<tr>
+<td>“Open a file” where nothing is loaded</td>
+<td><code dir="auto">open: (view) => …</code>, told <code dir="auto">core.tab.home</code></td>
+</tr>
+<tr>
+<td>to save what the reader made</td>
+<td><code dir="auto">plugin.commands.run('session.save')</code>, its <code dir="auto">bytes</code>; <code dir="auto">session.open</code> with <code dir="auto">{ data }</code></td>
+</tr>
+</tbody>
+</table>
 <p>A load answers with <code dir="auto">{ ok, value, message }</code>: <code dir="auto">value.structures</code> are the rows it made, <code dir="auto">message</code> says why it failed. The
 address may be one of your page’s server or a full one; <code dir="auto">format: 'mmcif'</code> says what a file’s name does not.</p>
 <p>Loads read their files at the same time and land in the order you asked for them. An edit that names no structure waits
@@ -529,48 +529,48 @@ mode of a click, the bar and the panel are the viewer’s, each in an element of
 words, with <code dir="auto">QueryLanguages</code>). Mount the panel alone and the field and the mode are at its top. Undo in the panel takes
 back what your reader did, never what your page loaded before. A button of your own that a reader presses runs with
 <code dir="auto">{ origin: 'person' }</code>, and is undone too.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>You want</th><th>Use</th></tr></thead><tbody><tr><td>to select from your own code</td><td><code dir="auto">plugin.commands.run('selection.set', { target: 'B:248' })</code></td></tr><tr><td>to know when it changes</td><td><code dir="auto">plugin.models.selection.summary.subscribe(…)</code></td></tr><tr><td>the field and the panel</td><td><code dir="auto">Selection</code> in <code dir="auto">spec</code>; the example has the imports</td></tr><tr><td>PyMOL’s, VMD’s, Jmol’s words</td><td><code dir="auto">QueryLanguages</code> in <code dir="auto">spec</code>; addresses and names need nothing</td></tr><tr><td>to measure, to clip</td><td><code dir="auto">Tools</code> with <code dir="auto">Measurement</code>, <code dir="auto">Tools</code> with <code dir="auto">Clipping</code>: a section each</td></tr><tr><td>to move, to superpose</td><td><code dir="auto">Shape</code>, <code dir="auto">Tools</code> and <code dir="auto">Move</code>; <code dir="auto">Superposition</code></td></tr><tr><td>a section gone</td><td><code dir="auto">createStructUi(plugin, { overrides: { 'core.selection-section.color': null } })</code></td></tr><tr><td>your own section in the panel</td><td><code dir="auto">add: [{ place: 'selection-section', id, label, view }]</code></td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>You want</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>to select from your own code</td>
+<td><code dir="auto">plugin.commands.run('selection.set', { target: 'B:248' })</code></td>
+</tr>
+<tr>
+<td>to know when it changes</td>
+<td><code dir="auto">plugin.models.selection.summary.subscribe(…)</code></td>
+</tr>
+<tr>
+<td>the field and the panel</td>
+<td><code dir="auto">Selection</code> in <code dir="auto">spec</code>; the example has the imports</td>
+</tr>
+<tr>
+<td>PyMOL’s, VMD’s, Jmol’s words</td>
+<td><code dir="auto">QueryLanguages</code> in <code dir="auto">spec</code>; addresses and names need nothing</td>
+</tr>
+<tr>
+<td>to measure, to clip</td>
+<td><code dir="auto">Tools</code> with <code dir="auto">Measurement</code>, <code dir="auto">Tools</code> with <code dir="auto">Clipping</code>: a section each</td>
+</tr>
+<tr>
+<td>to move, to superpose</td>
+<td><code dir="auto">Shape</code>, <code dir="auto">Tools</code> and <code dir="auto">Move</code>; <code dir="auto">Superposition</code></td>
+</tr>
+<tr>
+<td>a section gone</td>
+<td><code dir="auto">createStructUi(plugin, { overrides: { 'core.selection-section.color': null } })</code></td>
+</tr>
+<tr>
+<td>your own section in the panel</td>
+<td><code dir="auto">add: [{ place: 'selection-section', id, label, view }]</code></td>
+</tr>
+</tbody>
+</table>
 <div class="sl-heading-wrapper level-h2"><h2 id="one-control">One control</h2><a class="sl-anchor-link" href="#one-control"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “One control”</span></a></div>
 <p><code dir="auto">plugin.value(name, word)</code> is one value of the scene, and <code dir="auto">ui.control</code> draws the viewer’s control for it. This page has
 a density with one slider, a color of the viewer’s, and a color input of its own.</p>
@@ -583,48 +583,48 @@ a density with one slider, a color of the viewer’s, and a color input of its o
 <p>The name is what a person would say: <code dir="auto">density</code> or <code dir="auto">map</code> for the only one there is, <code dir="auto">ligand</code>, <code dir="auto">1CBS/Ligand</code>, <code dir="auto">#2/ligand</code>
 (the second structure’s), or the <code dir="auto">ref</code> your MolViewSpec document gave it. The value may be asked for before anything is
 loaded: it is followed, and <code dir="auto">value.message</code> says why it is not there yet, or which names there are.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>You want</th><th>Use</th></tr></thead><tbody><tr><td>an isovalue, in σ</td><td><code dir="auto">plugin.value('density', 'isovalue')</code>; <code dir="auto">{ unit: 'absolute' }</code> for the map’s own unit</td></tr><tr><td>a color</td><td><code dir="auto">plugin.value('ligand', 'color')</code>; it takes <code dir="auto">'orange'</code> and <code dir="auto">'#ff8800'</code></td></tr><tr><td>to fade it, to hide it</td><td>the words <code dir="auto">opacity</code> and <code dir="auto">visible</code></td></tr><tr><td>what it is colored by, how drawn</td><td><code dir="auto">colorBy</code> (<code dir="auto">'chain-id'</code>), <code dir="auto">style</code> (<code dir="auto">'cartoon'</code>)</td></tr><tr><td>to set it from your code</td><td><code dir="auto">await level.set(2)</code>; its answer has <code dir="auto">ok</code>, and <code dir="auto">message</code> when not. It is your reader’s to undo</td></tr><tr><td>to show it</td><td><code dir="auto">level.value.subscribe((v) => …)</code></td></tr><tr><td>the control without its label</td><td><code dir="auto">ui.control(level, element, { compact: true, label: 'Contour' })</code></td></tr><tr><td>several controls</td><td>one <code dir="auto">const ui = createStructUi(plugin)</code>, then <code dir="auto">ui.control(…)</code> for each</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>You want</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>an isovalue, in σ</td>
+<td><code dir="auto">plugin.value('density', 'isovalue')</code>; <code dir="auto">{ unit: 'absolute' }</code> for the map’s own unit</td>
+</tr>
+<tr>
+<td>a color</td>
+<td><code dir="auto">plugin.value('ligand', 'color')</code>; it takes <code dir="auto">'orange'</code> and <code dir="auto">'#ff8800'</code></td>
+</tr>
+<tr>
+<td>to fade it, to hide it</td>
+<td>the words <code dir="auto">opacity</code> and <code dir="auto">visible</code></td>
+</tr>
+<tr>
+<td>what it is colored by, how drawn</td>
+<td><code dir="auto">colorBy</code> (<code dir="auto">'chain-id'</code>), <code dir="auto">style</code> (<code dir="auto">'cartoon'</code>)</td>
+</tr>
+<tr>
+<td>to set it from your code</td>
+<td><code dir="auto">await level.set(2)</code>; its answer has <code dir="auto">ok</code>, and <code dir="auto">message</code> when not. It is your reader’s to undo</td>
+</tr>
+<tr>
+<td>to show it</td>
+<td><code dir="auto">level.value.subscribe((v) => …)</code></td>
+</tr>
+<tr>
+<td>the control without its label</td>
+<td><code dir="auto">ui.control(level, element, { compact: true, label: 'Contour' })</code></td>
+</tr>
+<tr>
+<td>several controls</td>
+<td>one <code dir="auto">const ui = createStructUi(plugin)</code>, then <code dir="auto">ui.control(…)</code> for each</td>
+</tr>
+</tbody>
+</table>
 <p><code dir="auto">isovalue</code>, and the names <code dir="auto">density</code> and <code dir="auto">map</code>, come with the feature <code dir="auto">Volume</code>, as loading a map does: a canvas of your
 own names it in its <code dir="auto">spec</code>, as this one. The viewer has it.</p>
 <p>An input of your own works on the same value. Its ends come with the map, so they are followed too:</p>
@@ -657,36 +657,36 @@ again.</p>
 <div class="expressive-code"><figure class="frame has-title not-content"><figcaption class="header"><span class="title">embed.ts</span></figcaption><pre data-language="ts"><code><div class="ec-line"><div class="code"><span style="--0:#C792EA;--1:#8844AE">import</span><span style="--0:#D6DEEB;--1:#403F53"> { createStructViewerHost } </span><span style="--0:#C792EA;--1:#8844AE">from</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">@molstar/struct-viewer/host</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53">;</span></div></div><div class="ec-line"><div class="code">
 </div></div><div class="ec-line"><div class="code"><span style="--0:#919F9F;--1:#5F636F">/**</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#919F9F;--1:#5F636F"> </span></span><span style="--0:#919F9F;--1:#5F636F">* The viewer in the page's colors: its own in look.css, here what is behind the structure in the light and the dark.</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#919F9F;--1:#5F636F"> </span></span><span style="--0:#919F9F;--1:#5F636F">* Beside it the page's words on what is clicked, not the viewer's Home: the page chose the structure.</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#919F9F;--1:#5F636F"> </span></span><span style="--0:#919F9F;--1:#5F636F">*/</span></div></div><div class="ec-line"><div class="code"><span style="--0:#C792EA;--1:#8844AE">export const </span><span style="--0:#82AAFF;--1:#3B61B0">embed</span><span style="--0:#C792EA;--1:#8844AE"> = </span><span style="--0:#D9F5DD;--1:#111111">(</span><span style="--0:#D7DBE0;--1:#403F53">target</span><span style="--0:#7FDBCA;--1:#096E72">:</span><span style="--0:#C792EA;--1:#8844AE"> </span><span style="--0:#C5E478;--1:#3B61B0">string</span><span style="--0:#C792EA;--1:#8844AE">, </span><span style="--0:#D7DBE0;--1:#403F53">file</span><span style="--0:#7FDBCA;--1:#096E72">:</span><span style="--0:#C792EA;--1:#8844AE"> </span><span style="--0:#C5E478;--1:#3B61B0">string</span><span style="--0:#C792EA;--1:#8844AE">, </span><span style="--0:#D7DBE0;--1:#403F53">theme</span><span style="--0:#7FDBCA;--1:#096E72">:</span><span style="--0:#C792EA;--1:#8844AE"> </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">light</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#C792EA;--1:#8844AE"> </span><span style="--0:#7FDBCA;--1:#096E72">|</span><span style="--0:#C792EA;--1:#8844AE"> </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">dark</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D9F5DD;--1:#111111">)</span><span style="--0:#C792EA;--1:#8844AE"> =></span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#82AAFF;--1:#3B61B0">createStructViewerHost</span><span style="--0:#D6DEEB;--1:#403F53">(target</span><span style="--0:#C792EA;--1:#8844AE">, {</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#C792EA;--1:#8844AE">    </span></span><span style="--0:#C792EA;--1:#8844AE">options: { </span><span style="--0:#D6DEEB;--1:#403F53">theme</span><span style="--0:#C792EA;--1:#8844AE">, background: { light: </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">#fbf7ef</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#C792EA;--1:#8844AE">, dark: </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">#16202b</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#C792EA;--1:#8844AE"> }, view: </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">club.tab.reading</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#C792EA;--1:#8844AE"> },</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#C792EA;--1:#8844AE">    </span></span><span style="--0:#C792EA;--1:#8844AE">viewerSpec: {</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#C792EA;--1:#8844AE">      </span></span><span style="--0:#C792EA;--1:#8844AE">overrides: { </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">core.tab.home</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#C792EA;--1:#8844AE">: </span><span style="--0:#FF6A83;--1:#A24848">null</span><span style="--0:#C792EA;--1:#8844AE"> },</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#C792EA;--1:#8844AE">      </span></span><span style="--0:#C792EA;--1:#8844AE">add:</span><span style="--0:#D6DEEB;--1:#403F53"> [</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">        </span></span><span style="--0:#D6DEEB;--1:#403F53">{</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">          </span></span><span style="--0:#D6DEEB;--1:#403F53">place: </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">rail-tab</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">          </span></span><span style="--0:#D6DEEB;--1:#403F53">id: </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">club.tab.reading</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">          </span></span><span style="--0:#D6DEEB;--1:#403F53">label: </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">Reading</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">          </span></span><span style="--0:#D6DEEB;--1:#403F53">icon: </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">book-open</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">          </span></span><span style="--0:#D6DEEB;--1:#403F53">before: </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">core.tab.scene</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">          </span></span><span style="--0:#D6DEEB;--1:#403F53">view: {</span></div></div><div class="ec-line"><div class="code"><span class="indent">            </span><span style="--0:#82AAFF;--1:#3B61B0">mount</span><span style="--0:#D9F5DD;--1:#111111">(</span><span style="--1:#403F53"><span style="--0:#D7DBE0">element</span><span style="--0:#D6DEEB">, { </span><span style="--0:#D7DBE0">plugin</span><span style="--0:#D6DEEB"> }</span></span><span style="--0:#D9F5DD;--1:#111111">)</span><span style="--0:#D6DEEB;--1:#403F53"> {</span></div></div><div class="ec-line"><div class="code"><span class="indent">              </span><span style="--0:#82AAFF;--1:#3B61B0">const</span><span style="--0:#C792EA;--1:#8844AE"> </span><span style="--0:#82AAFF;--1:#3B61B0">text</span><span style="--0:#C792EA;--1:#8844AE"> = </span><span style="--0:#D6DEEB;--1:#403F53">document</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">createElement</span><span style="--0:#D6DEEB;--1:#403F53">(</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">p</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53">);</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">              </span></span><span style="--0:#D6DEEB;--1:#403F53">element</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">append</span><span style="--0:#D6DEEB;--1:#403F53">(text);</span></div></div><div class="ec-line"><div class="code"><span class="indent">              </span><span style="--0:#82AAFF;--1:#3B61B0">const</span><span style="--0:#C792EA;--1:#8844AE"> </span><span style="--0:#82AAFF;--1:#3B61B0">focus</span><span style="--0:#C792EA;--1:#8844AE"> = </span><span style="--0:#D6DEEB;--1:#403F53">plugin</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#FAF39F;--1:#111111">models</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#FAF39F;--1:#111111">focus</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#FAF39F;--1:#111111">current</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">subscribe</span><span style="--0:#D6DEEB;--1:#403F53">(</span><span style="--0:#D9F5DD;--1:#111111">(</span><span style="--0:#D7DBE0;--1:#403F53">f</span><span style="--0:#D9F5DD;--1:#111111">)</span><span style="--0:#C792EA;--1:#8844AE"> => {</span></div></div><div class="ec-line"><div class="code"><span class="indent">                </span><span style="--0:#D6DEEB;--1:#403F53">text</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#7FDBCA;--1:#096E72">textContent</span><span style="--0:#C792EA;--1:#8844AE"> = </span><span style="--0:#D6DEEB;--1:#403F53">f</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#C792EA;--1:#8844AE">                  </span></span><span style="--0:#C792EA;--1:#8844AE">? </span><span style="--0:#D6DEEB;--1:#403F53">`</span><span style="--0:#ECC48D;--1:#3B61B0">You are looking at </span><span style="--0:#E2817F;--1:#B23834">${</span><span style="--0:#D6DEEB;--1:#403F53">f</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#7FDBCA;--1:#096E72">label</span><span style="--0:#E2817F;--1:#B23834">}</span><span style="--0:#ECC48D;--1:#3B61B0">. What is around it?</span><span style="--0:#D6DEEB;--1:#403F53">`</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#C792EA;--1:#8844AE">                  </span></span><span style="--0:#C792EA;--1:#8844AE">: </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">This protein carries retinoic acid through the cell. Click the ligand in its pocket.</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#C792EA;--1:#8844AE">;</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#C792EA;--1:#8844AE">              </span></span><span style="--0:#C792EA;--1:#8844AE">}</span><span style="--0:#D6DEEB;--1:#403F53">);</span></div></div><div class="ec-line"><div class="code"><span class="indent">              </span><span style="--0:#C792EA;--1:#8844AE">return</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#D9F5DD;--1:#111111">()</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#C792EA;--1:#8844AE">=></span><span style="--0:#D6DEEB;--1:#403F53"> focus</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#82AAFF;--1:#3B61B0">unsubscribe</span><span style="--0:#D6DEEB;--1:#403F53">();</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">            </span></span><span style="--0:#D6DEEB;--1:#403F53">},</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">          </span></span><span style="--0:#D6DEEB;--1:#403F53">},</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">        </span></span><span style="--0:#D6DEEB;--1:#403F53">},</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">      </span></span><span style="--0:#D6DEEB;--1:#403F53">]</span><span style="--0:#C792EA;--1:#8844AE">,</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#C792EA;--1:#8844AE">    </span></span><span style="--0:#C792EA;--1:#8844AE">},</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#C792EA;--1:#8844AE">    </span></span><span style="--0:#C792EA;--1:#8844AE">loads:</span><span style="--0:#D6DEEB;--1:#403F53"> [{ kind: </span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#ECC48D;--1:#984E4D">url</span><span style="--0:#D9F5DD;--1:#111111">'</span><span style="--0:#D6DEEB;--1:#403F53">, url: file }]</span><span style="--0:#C792EA;--1:#8844AE">,</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#C792EA;--1:#8844AE">  </span></span><span style="--0:#C792EA;--1:#8844AE">}</span><span style="--0:#D6DEEB;--1:#403F53">);</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="import { createStructViewerHost } from &#x27;@molstar/struct-viewer/host&#x27;;/** * The viewer in the page&#x27;s colors: its own in look.css, here what is behind the structure in the light and the dark. * Beside it the page&#x27;s words on what is clicked, not the viewer&#x27;s Home: the page chose the structure. */export const embed = (target: string, file: string, theme: &#x27;light&#x27; | &#x27;dark&#x27;) =>  createStructViewerHost(target, {    options: { theme, background: { light: &#x27;#fbf7ef&#x27;, dark: &#x27;#16202b&#x27; }, view: &#x27;club.tab.reading&#x27; },    viewerSpec: {      overrides: { &#x27;core.tab.home&#x27;: null },      add: [        {          place: &#x27;rail-tab&#x27;,          id: &#x27;club.tab.reading&#x27;,          label: &#x27;Reading&#x27;,          icon: &#x27;book-open&#x27;,          before: &#x27;core.tab.scene&#x27;,          view: {            mount(element, { plugin }) {              const text = document.createElement(&#x27;p&#x27;);              element.append(text);              const focus = plugin.models.focus.current.subscribe((f) => {                text.textContent = f                  ? &#x60;You are looking at ${f.label}. What is around it?&#x60;                  : &#x27;This protein carries retinoic acid through the cell. Click the ligand in its pocket.&#x27;;              });              return () => focus.unsubscribe();            },          },        },      ],    },    loads: [{ kind: &#x27;url&#x27;, url: file }],  });"><div></div></button></div></figure></div>
 <p>You can set:</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Property</th><th>What follows</th></tr></thead><tbody><tr><td><code dir="auto">--msui-bg</code>, <code dir="auto">--msui-fg</code>, <code dir="auto">--msui-accent</code></td><td>every surface, text, line and mark; the sequence too</td></tr><tr><td><code dir="auto">--msui-font-sans</code></td><td>all text</td></tr><tr><td><code dir="auto">--msui-font-mono</code></td><td>code, addresses, and the numbers and letters of the sequence</td></tr><tr><td><code dir="auto">--msui-inset</code></td><td>how far text starts from a panel’s edge (12 px); a section of your own pads its content by <code dir="auto">var(--msui-inner)</code> to start there too</td></tr><tr><td><code dir="auto">--msui-radius-lg</code>, <code dir="auto">--msui-radius-md</code>, <code dir="auto">--msui-radius-sm</code></td><td>the corners of panels and bars, of buttons and rows, of small marks; <code dir="auto">0</code> is square</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>What follows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">--msui-bg</code>, <code dir="auto">--msui-fg</code>, <code dir="auto">--msui-accent</code></td>
+<td>every surface, text, line and mark; the sequence too</td>
+</tr>
+<tr>
+<td><code dir="auto">--msui-font-sans</code></td>
+<td>all text</td>
+</tr>
+<tr>
+<td><code dir="auto">--msui-font-mono</code></td>
+<td>code, addresses, and the numbers and letters of the sequence</td>
+</tr>
+<tr>
+<td><code dir="auto">--msui-inset</code></td>
+<td>how far text starts from a panel’s edge (12 px); a section of your own pads its content by <code dir="auto">var(--msui-inner)</code> to start there too</td>
+</tr>
+<tr>
+<td><code dir="auto">--msui-radius-lg</code>, <code dir="auto">--msui-radius-md</code>, <code dir="auto">--msui-radius-sm</code></td>
+<td>the corners of panels and bars, of buttons and rows, of small marks; <code dir="auto">0</code> is square</td>
+</tr>
+</tbody>
+</table>
 <p>The numbers under the sequence are in a monospace font so they line up: set <code dir="auto">--msui-font-mono</code> to one that goes with
 yours. Switches and round counters keep their shape.</p>
 <p>Without <code dir="auto">theme</code> the viewer follows the system’s light or dark. <code dir="auto">setTheme</code> turns it with your page. It is not kept: a
@@ -694,4 +694,4 @@ theme that the person picks in the viewer afterwards wins.</p>
 <p>Your page’s own rules win over the viewer’s: a bare <code dir="auto">button { … }</code> or <code dir="auto">input { … }</code> in your CSS restyles its buttons and
 fields too. Give such a rule a scope of its own, or put it in a cascade layer (<code dir="auto">@layer site { button { … } }</code>).</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="more">More</h2><a class="sl-anchor-link" href="#more"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “More”</span></a></div>
-<p>Options, loads and URL parameters are in the UI Storybook, under <strong>Struct* › Viewer › Docs › Embedding</strong>.</p></div><footer class="sl-flex astro-fm5gqww5"><div class="meta sl-flex astro-fm5gqww5"></div><div class="pagination-links print:hidden astro-zwgddfdb" dir="ltr"><a href="/docs/v6/viewers/struct/" rel="prev" class="astro-zwgddfdb"><svg aria-hidden="true" class="astro-zwgddfdb astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;"><path d="M17 11H9.41l3.3-3.29a1.004 1.004 0 1 0-1.42-1.42l-5 5a1 1 0 0 0-.21.33 1 1 0 0 0 0 .76 1 1 0 0 0 .21.33l5 5a1.002 1.002 0 0 0 1.639-.325 1 1 0 0 0-.219-1.095L9.41 13H17a1 1 0 0 0 0-2Z"/></svg><span class="astro-zwgddfdb">Previous<br class="astro-zwgddfdb"><span class="link-title astro-zwgddfdb">Struct*</span></span></a><a href="/docs/v6/viewers/seq/" rel="next" class="astro-zwgddfdb"><svg aria-hidden="true" class="astro-zwgddfdb astro-s2b5g7qz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;"><path d="M17.92 11.62a1.001 1.001 0 0 0-.21-.33l-5-5a1.003 1.003 0 1 0-1.42 1.42l3.3 3.29H7a1 1 0 0 0 0 2h7.59l-3.3 3.29a1.002 1.002 0 0 0 .325 1.639 1 1 0 0 0 1.095-.219l5-5a1 1 0 0 0 .21-.33 1 1 0 0 0 0-.76Z"/></svg><span class="astro-zwgddfdb">Next<br class="astro-zwgddfdb"><span class="link-title astro-zwgddfdb">Seq*</span></span></a></div></footer></div></div></main></div></div></div></div></body></html>
+<p>Options, loads and URL parameters are in the UI Storybook, under <strong>Struct* › Viewer › Docs › Embedding</strong>.</p></div><footer class="sl-flex astro-p22x5rjw"><div class="meta sl-flex astro-p22x5rjw"></div><div class="pagination-links print:hidden astro-hbdibxck" dir="ltr"><a href="/docs/v6/viewers/struct/" rel="prev" class="astro-hbdibxck"><svg aria-hidden="true" class="astro-hbdibxck astro-2cgcvthz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;"><path d="M17 11H9.41l3.3-3.29a1.004 1.004 0 1 0-1.42-1.42l-5 5a1 1 0 0 0-.21.33 1 1 0 0 0 0 .76 1 1 0 0 0 .21.33l5 5a1.002 1.002 0 0 0 1.639-.325 1 1 0 0 0-.219-1.095L9.41 13H17a1 1 0 0 0 0-2Z"/></svg><span class="astro-hbdibxck">Previous<br class="astro-hbdibxck"><span class="link-title astro-hbdibxck">Struct*</span></span></a><a href="/docs/v6/viewers/seq/" rel="next" class="astro-hbdibxck"><svg aria-hidden="true" class="astro-hbdibxck astro-2cgcvthz" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;"><path d="M17.92 11.62a1.001 1.001 0 0 0-.21-.33l-5-5a1.003 1.003 0 1 0-1.42 1.42l3.3 3.29H7a1 1 0 0 0 0 2h7.59l-3.3 3.29a1.002 1.002 0 0 0 .325 1.639 1 1 0 0 0 1.095-.219l5-5a1 1 0 0 0 .21-.33 1 1 0 0 0 0-.76Z"/></svg><span class="astro-hbdibxck">Next<br class="astro-hbdibxck"><span class="link-title astro-hbdibxck">Seq*</span></span></a></div></footer></div></div></main></div></div></div></div></body></html>
