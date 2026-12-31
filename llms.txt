@@ -38,9 +38,11 @@ Beside the module, in the package, each at its version (6.0.0-dev.1 here; write 
 - [Structure query languages](https://molstar.org/docs/v6/selections/query-language.md): MolQL and @molstar/struct-query-language: the builder, the MolScript parser, and the PyMOL, VMD, ChimeraX and Jmol transpilers.
 - [A first viewer](https://molstar.org/docs/v6/start/first-plugin.md): The v6 viewer Struct*, or the classic plugin and Viewer from v5, in a page: with a bundler or from the browser bundles; where the examples are.
 - [Migrating from v5](https://molstar.org/docs/v6/start/migrating-from-v5.md): The changes that affect most v5 code when it moves to Mol* v6, and where to find the full list.
-- [Command-line tools](https://molstar.org/docs/v6/tools/command-line.md): The mvs-render, cif2bcif and cifschema commands: installing and running them.
+- [Send a page, or put it on the web](https://molstar.org/docs/v6/start/on-the-web.md): A page that uses Mol*, packed with everything it needs: what to make for whom, where to put it, GitHub Pages step by step, and what others can then read.
+- [Command-line tools](https://molstar.org/docs/v6/tools/command-line.md): The molstar-app, mvs-render, cif2bcif and cifschema commands: installing and running them.
 - [Servers](https://molstar.org/docs/v6/tools/servers.md): The Mol* v6 server packages and their commands; what they serve is as in v5.
 - [Struct*](https://molstar.org/docs/v6/viewers/struct.md): Struct*, the new structure viewer on a headless plugin: its packages, installing and embedding it, and where its documentation is.
+- [Viewer size](https://molstar.org/docs/v6/viewers/viewer-size.md): What is in the Struct* viewer's 12 MB file, what smaller pages weigh, and how to compose a viewer with only what you use.
 
 ## Mol* 5
 
